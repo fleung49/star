@@ -425,11 +425,16 @@ TVG2,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/54972
 港澳台|备①,#genre#
 無綫新聞台,https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8
 无线新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
+无线新闻,http://50.7.233.114:8278/inews_twn/playlist.m3u8
 无线新闻,http://mtayeh.ottb.xyz/live/774710333494/659822672281/58592.m3u8
 无线新闻,http://ysift55.xyz/9F54C43547F0/28EB3B5ABFD4/616461
 无线新闻,http://main.light-ott.net:80/play/live.php?extension=ts&mac=00:1A:79:C6:EE:76&stream=1495601
 无线新闻,http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1A:79:7E:2F:ED&stream=153399
 翡翠台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
+翡翠台,http://50.7.233.114:8278/jade_twn/playlist.m3u8
+翡翠台,http://50.7.233.114:8278/Jade_xue/playlist.m3u8
+翡翠台,http://50.7.233.114:8278/Tvbjade/playlist.m3u8
+明珠台,http://50.7.233.114:8278/pearl_twn/playlist.m3u8
 翡翠台,http://211.97.63.3:3443/hls/541/index.m3u8
 翡翠台,http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
 翡翠台,https://cdn6.cc.cd/163189/fct
@@ -438,9 +443,12 @@ TVG2,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/54972
 華麗翡翠台(硬字幕),https://cdn6.cc.cd/163189/jade
 華麗翡翠台(新加坡),https://cdn3.123.rr.kg/stream/live/jade/
 明珠台,https://cdn6.cc.cd/163189/mzt
+明珠台,https://hrtv.118138.xyz/hr/5piO54-g5Y-w.m3u8
+TVB Plus,http://50.7.233.114:8278/j2_twn/playlist.m3u8
 TVB Plus,http://167.88.62.43:64012/0.ts
 TVB Plus,https://cdn6.cc.cd/163189/tvbp
 TVB Plus,https://cdn3.123.rr.kg/stream/tvb/tvbp/
+TVB娱乐新闻,http://50.7.233.114:8278/Tvbentertainment/playlist.m3u8
 TVB娱乐新闻台,https://cdn6.cc.cd/163189/ylxw
 TVBe,https://amg01868-amg01868c5-tvbanywhere-us-4493.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbe-tvbanywhereus/playlist.m3u8
 TVBe,http://line.tivi-one.net:80/play/live.php?extension=ts&mac=00:1A:79:C6:EE:76&stream=1495602
@@ -456,6 +464,7 @@ TVB星河,https://cdn6.cc.cd/163189/tvbxh
 功夫台,https://cdn6.cc.cd/163189/yzwx
 千禧经典台,https://cdn3.123.rr.kg/163189/tvbc
 千禧经典台,http://tv.cloudcdn.me:80/live.ts?uid=4280&deviceMac=00:1A:79:17:C1:7F&channelId=133057
+凤凰中文,http://50.7.233.114:8278/phoenixtv_hd/playlist.m3u8
 凤凰中文,http://ccav.zone.id/php/fh.php?id=2
 凤凰中文,http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
 凤凰中文,http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
@@ -465,6 +474,7 @@ TVB星河,https://cdn6.cc.cd/163189/tvbxh
 凤凰中文,video://https://www.faintv.com/channel/204
 凤凰中文,video://http://115.190.252.60/gangaotai/play.php?name=凤凰中文
 凤凰中文,http://31.43.191.125:8080/restream/restream/34629
+凤凰资讯,http://50.7.233.114:8278/phoenixinfo_hd/playlist.m3u8
 凤凰资讯,http://ccav.zone.id/php/fh.php?id=1
 凤凰资讯,http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
 凤凰资讯,http://31.43.191.125:8080/restream/restream/34641
@@ -473,6 +483,7 @@ TVB星河,https://cdn6.cc.cd/163189/tvbxh
 凤凰资讯,https://cdn6.cc.cd/163189/fhzx
 凤凰资讯,video://https://www.faintv.com/channel/120
 凤凰资讯,video://http://115.190.252.60/gangaotai/play.php?name=凤凰资讯
+凤凰香港,http://50.7.233.114:8278/hkphoenix_twn/playlist.m3u8
 凤凰香港,http://ccav.zone.id/php/fh.php?id=3
 凤凰香港,http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
 凤凰香港,http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8
@@ -485,6 +496,7 @@ HOY76,https://cdn11.123.rr.kg/163189/hoy76
 HOY77,https://cdn6.cc.cd/163189/hoy
 HOY77,https://fast.hidns.vip/163189/hoy
 HOY77,https://cdn.123.rr.kg/163189/hoy
+HOY78,http://50.7.233.114:8278/hoycaijing_twn/playlist.m3u8
 HOY78,https://cdn.123.rr.kg/163189/hoy78
 HOY78,https://fast.hidns.vip/163189/hoy78
 HOY剧集台,https://cdn11.163189.xyz/163189/c4df21397505587b
@@ -502,10 +514,10 @@ Now-爆谷台,rtmp://pull-mpeg-hs-cny-f5.douyincdn.com/live/xiangjiaoge-baogu
 Now-星影台,rtmp://pull-mpeg-hs-cny-f5.douyincdn.com/live/xiangjiaoge-xingying
 Now-华剧台,rtmp://pull-mpeg-hs-cny-f5.douyincdn.com/live/xiangjiaoge-huaju
 Now-紫金台,rtmp://pull-mpeg-hs-cny-f5.douyincdn.com/live/xiangjiaoge-zijin
-美亚电影,http://app.kds666.top:5566/api.php?id=13&s=1
+美亚电影,http://50.7.233.114:8278/meiyamovie_twn/playlist.m3u8
 POPC,http://app.kds666.top:5566/api.php?id=16&s=1
-ViuTV,http://app.kds666.top:5566/api.php?id=11&s=2
-ViuTV6,http://app.kds666.top:5566/api.php?id=12&s=2
+VIUTV,http://50.7.233.114:8278/viu1_twn/playlist.m3u8
+VIUTV 6,http://50.7.233.114:8278/viusix_twn/playlist.m3u8
 VIU华剧台,http://app.kds666.top:5566/api.php?id=131&s=11
 巴士的AITV,http://app.kds666.top:5566/api.php?id=53&s=2
 香港C+頻道,http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/index.m3u8
@@ -518,22 +530,31 @@ VIU华剧台,http://app.kds666.top:5566/api.php?id=131&s=11
 澳門體育,https://cdn6.cc.cd/163189/amty
 澳門綜藝,https://cdn6.cc.cd/163189/amzy
 澳門蓮花,https://cdn6.cc.cd/163189/amlh
+天映频道,http://50.7.233.114:8278/ctv18_twn/playlist.m3u8
 天映频道,https://10.fast.hidns.vip/163189/typd/
 天映频道,https://cdn10.123.rr.kg/163189/typd/
 天映频道,https://cdn3.indevs.in/stream/live/typd/
+天映经典,http://50.7.233.114:8278/Celestial2/playlist.m3u8
 天映经典,https://cdn3.indevs.in/stream/live/ccm/
 天映经典,https://10.fast.hidns.vip/163189/ccm/
+Astro AOD,http://50.7.233.114:8278/Aodhd/playlist.m3u8
 Astro AOD,https://cdn3.indevs.in/stream/live/aod/
+Astro AEC,http://50.7.233.114:8278/AEC/playlist.m3u8
 Astro AEC,https://cdn3.indevs.in/stream/live/aec/
+Astro QJ,http://50.7.233.114:8278/Quanjia/playlist.m3u8
 Astro QJ,https://cdn3.indevs.in/stream/live/qj/
-Astro欢喜台,https://cdn3.indevs.in/stream/live/hxt/
-爱奇艺,https://cdn3.indevs.in/stream/live/iqiyi/
+Astro 欢喜台,http://50.7.233.114:8278/Huahee/playlist.m3u8
+Astro 欢喜台,https://cdn3.indevs.in/stream/live/hxt/
+Astro 爱奇艺,http://50.7.233.114:8278/Qiyi/playlist.m3u8
+Astro 爱奇艺,https://cdn3.indevs.in/stream/live/iqiyi/
+八度空间,http://50.7.233.114:8278/TV8/playlist.m3u8
 八度空间,https://cdn6.cc.cd/163189/8tv
 CH5,https://cdn6.cc.cd/163189/ch5
 CH8,https://cdn6.cc.cd/163189/ch8
 CHU,https://cdn6.cc.cd/163189/chu
-HUB娱家,http://rihou.cc:555/tv/[Hk]HUB娱家
-HUB都会,http://rihou.cc:555/tv/[Hk]HUB都会
+新加CHANNEL U,http://50.7.233.114:8278/ChannelU/playlist.m3u8
+新加CHANNEL 5,http://50.7.233.114:8278/Channel5HD/playlist.m3u8
+新加CHANNEL 8,http://50.7.233.114:8278/Channel8HD/playlist.m3u8
 CCTV1,http://173.208.234.146/live/cctv1.m3u8
 CCTV1,http://74.91.26.218:82/live/cctv1hd.m3u8
 CCTV2,http://173.208.234.146/live/cctv2.m3u8
@@ -592,21 +613,35 @@ KTSF26洛杉磯三藩市,http://38.64.72.148/hls/modn/list/4026/playlist.m3u8
 南美新聞台,video://https://m.italkbbtv.com/live/62cc94444725b5305843ae06
 寰宇新闻台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv
 中天新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
+中天新闻,http://50.7.233.114:8278/ctinews/playlist.m3u8
 中天新闻,http://dev.sugonedu.com:8081/live/999ztxw.m3u8
 中天新闻,http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=中天新闻&l=2&any=1&key=888
 中天新闻,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV28.m3u8
 中天新闻 YT,https://www.youtube.com/watch?v=vr3XyVCR4T0
-中天娱乐,http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=中天娱乐&l=2&any=1&key=888
-中天综合,http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=中天综合&l=2&any=1&key=888
-中天亞洲台,http://app.kds666.top:5566/api.php?id=14&s=4
+中天娱乐,http://50.7.233.114:8278/ctient/playlist.m3u8
+中天综合,http://50.7.233.114:8278/ctizhonghe/playlist.m3u8
 中天亚洲,http://tv.cloudcdn.me:80/live.ts?uid=4280&deviceMac=00:1A:79:17:C1:7F&channelId=133119
 中視新聞,http://74.91.26.218:82/live/ctvnews.m3u8
 中視,http://74.91.26.218:82/live/ctv.m3u8
 中视经典,http://167.88.62.43:64008/0.ts
 中视菁采,http://167.88.62.43:64009/0.ts
+TVBS,http://50.7.233.114:8278/tvbs/playlist.m3u8
+TVBS新闻,http://50.7.233.114:8278/tvbs_n/playlist.m3u8
+TVBS欢乐,http://50.7.233.114:8278/tvbshuanle_twn/playlist.m3u8
+TVBS Asia,http://50.7.233.114:8278/Tvbasia/playlist.m3u8
 TVBS亞洲台,http://15611-huge.cdn-o2.me/live/4b1cb29e33/9ea2b8c5e827/500947.ts
 TVBS亞洲台,video://https://m.italkbbtv.com/live/62cc940d4725b5305843ac53
+东森新闻,http://50.7.233.114:8278/ettvnews/playlist.m3u8
+东森财经,http://50.7.233.114:8278/ettvcaijing_twn/playlist.m3u8
+东森综合,http://50.7.233.114:8278/ettvzhonghe/playlist.m3u8
+东森戏剧,http://50.7.233.114:8278/ettvdrama/playlist.m3u8
+东森洋片,http://50.7.233.114:8278/ettvwestern/playlist.m3u8
+东森电影,http://50.7.233.114:8278/ettvmovie/playlist.m3u8
+东森幼幼,http://50.7.233.114:8278/yoyo_twn/playlist.m3u8
+东森超视 34.5,http://50.7.233.114:8278/ettvsuper/playlist.m3u8
 东森超视 34.5,http://38.64.72.148/hls/modn/list/2013/chunklist0.m3u8
+非凡新闻,http://50.7.233.114:8278/feifannews_twn/playlist.m3u8
+年代新闻,http://50.7.233.114:8278/niandainews_twn/playlist.m3u8
 年代新闻,https://cdn.19891230.eu.org/api/Era-News/index.m3u8
 年代新闻,http://31.43.191.125:8080/restream/restream/34869
 龙华电影,https://8.fast.hidns.vip/163189/lhdy
