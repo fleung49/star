@@ -389,7 +389,6 @@ http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=博斯运动1&l=
 http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=智林体育&l=2&any=1&key=888
 #EXTINF:-1 group-title="☘️206台湾,#genre#" ,博斯网球
 http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=博斯网球&l=2&any=1&key=888
-
 #EXTINF:-1 group-title="50.7央视频特" ,CCTV1
 http://50.7.233.114:8278/cctv1/playlist.m3u8
 #EXTINF:-1 group-title="50.7央视频特" ,CCTV2
@@ -556,8 +555,6 @@ http://50.7.233.114:8278/AEC/playlist.m3u8
 http://50.7.233.114:8278/Huahee/playlist.m3u8
 #EXTINF:-1 group-title="50.7台湾频特" ,寰宇新闻
 http://50.7.233.114:8278/huanyuxinwen_twn/playlist.m3u8
-#EXTINF:-1 group-title="50.7台湾频特" ,寰宇财经
-http://50.7.233.114:8278/huanyutaiwan_twn/playlist.m3u8
 #EXTINF:-1 group-title="50.7台湾频特" ,中天新闻
 http://50.7.233.114:8278/ctinews/playlist.m3u8
 #EXTINF:-1 group-title="50.7台湾频特" ,中天亚洲
@@ -614,7 +611,9 @@ http://50.7.233.114:8278/ttv_taiwan/playlist.m3u8
 http://50.7.233.114:8278/ttvnews_twn/playlist.m3u8
 #EXTINF:-1 group-title="50.7台湾频特" ,公视台语
 http://50.7.233.114:8278/ctv2_twn/playlist.m3u8
-#EXTINF:-1 group-title="50.7台湾频特" ,三立闽南
+#EXTINF:-1 group-title="50.7台湾频特" ,三立新闻
+http://50.7.233.114:8278/ctiasia_twn/playlist.m3u8
+#EXTINF:-1 group-title="50.7台湾频特" ,三立台湾台
 http://50.7.233.114:8278/sanlitaiwan/playlist.m3u8
 #EXTINF:-1 group-title="50.7台湾频特" ,三立戏剧
 http://50.7.233.114:8278/sanlixiju_twn/playlist.m3u8
@@ -636,6 +635,8 @@ http://50.7.233.114:8278/badadrama/playlist.m3u8
 http://50.7.233.114:8278/badaentertain/playlist.m3u8
 #EXTINF:-1 group-title="50.7台湾频特" ,华艺综合
 http://50.7.233.114:8278/weishichinese_twn/playlist.m3u8
+#EXTINF:-1 group-title="50.7台湾频特" ,信吉
+http://50.7.233.114:8278/huanyutaiwan_twn/playlist.m3u8
 #EXTINF:-1 group-title="50.7台湾频特" ,大爱1台
 http://50.7.233.114:8278/daai_twn/playlist.m3u8
 #EXTINF:-1 group-title="50.7台湾频特" ,大爱2台
