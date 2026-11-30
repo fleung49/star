@@ -35,6 +35,68 @@ http://50.7.233.114:8278/cctv15/playlist.m3u8
 http://50.7.233.114:8278/cctv16/playlist.m3u8
 #EXTINF:-1 group-title="50.7央视频特" ,CCTV17
 http://50.7.233.114:8278/cctv17/playlist.m3u8
+#EXTINF:-1 group-title="192卫视频特" ,大湾区卫视
+http://192.151.150.154/live/nfws.m3u8
+#EXTINF:-1 group-title="192卫视频特" ,广东卫视
+http://192.151.150.154/live/gdwshd.m3u8
+#EXTINF:-1 group-title="192卫视频特" ,深圳卫视
+http://192.151.150.154/live/szwshd.m3u8
+#EXTINF:-1 group-title="192卫视频特" ,海南卫视
+http://192.151.150.154/live/lywshd.m3u8
+#EXTINF:-1 group-title="192卫视频特" ,三沙卫视
+http://192.151.150.154/live/ssws.m3u8
+#EXTINF:-1 group-title="192卫视频特" ,广西卫视
+http://192.151.150.154/live/gxwshd.m3u8
+#EXTINF:-1 group-title="192卫视频特" ,东南卫视
+http://192.151.150.154/live/dnwshd.m3u8
+#EXTINF:-1 group-title="192卫视频特" ,厦门卫视
+http://192.151.150.154/live/xmws.m3u8
+#EXTINF:-1 group-title="192卫视频特" ,东方卫视
+http://192.151.150.154/live/dfwshd.m3u8
+#EXTINF:-1 group-title="192卫视频特" ,浙江卫视
+http://192.151.150.154/live/zjwshd.m3u8
+#EXTINF:-1 group-title="192卫视频特" ,江苏卫视
+http://192.151.150.154/live/jswshd.m3u8
+#EXTINF:-1 group-title="192卫视频特" ,安徽卫视
+http://192.151.150.154/live/ahwshd.m3u8
+#EXTINF:-1 group-title="192卫视频特" ,湖南卫视
+http://192.151.150.154/live/hnwshd.m3u8
+#EXTINF:-1 group-title="192卫视频特" ,湖北卫视
+http://192.151.150.154/live/hbwshd.m3u8
+#EXTINF:-1 group-title="192卫视频特" ,重庆卫视
+http://192.151.150.154/live/cqwshd.m3u8
+#EXTINF:-1 group-title="192卫视频特" ,四川卫视
+http://192.151.150.154/live/scwshd.m3u8
+#EXTINF:-1 group-title="192卫视频特" ,贵州卫视
+http://192.151.150.154/live/gzwshd.m3u8
+#EXTINF:-1 group-title="192卫视频特" ,云南卫视
+http://192.151.150.154/live/ynwshd.m3u8
+#EXTINF:-1 group-title="192卫视频特" ,北京卫视
+http://192.151.150.154/live/bjwshd.m3u8
+#EXTINF:-1 group-title="192卫视频特" ,天津卫视
+http://192.151.150.154/live/tjwshd.m3u8
+#EXTINF:-1 group-title="192卫视频特" ,山东卫视
+http://192.151.150.154/live/sdwshd.m3u8
+#EXTINF:-1 group-title="192卫视频特" ,山西卫视
+http://192.151.150.154/live/sxwshd.m3u8
+#EXTINF:-1 group-title="192卫视频特" ,江西卫视
+http://192.151.150.154/live/jxwshd.m3u8
+#EXTINF:-1 group-title="192卫视频特" ,辽宁卫视
+http://192.151.150.154/live/lnwshd.m3u8
+#EXTINF:-1 group-title="192卫视频特" ,甘肃卫视
+http://192.151.150.154/live/gswshd.m3u8
+#EXTINF:-1 group-title="192卫视频特" ,陕西卫视
+http://192.151.150.154/live/snwshd.m3u8
+#EXTINF:-1 group-title="192卫视频特" ,宁夏卫视
+http://192.151.150.154/live/nxws.m3u8
+#EXTINF:-1 group-title="192卫视频特" ,西藏卫视
+http://192.151.150.154/live/xzws.m3u8
+#EXTINF:-1 group-title="192卫视频特" ,新疆卫视
+http://192.151.150.154/live/xjws.m3u8
+#EXTINF:-1 group-title="192卫视频特" ,青海卫视
+http://192.151.150.154/live/qhws.m3u8
+#EXTINF:-1 group-title="192卫视频特" ,宁夏卫视
+http://192.151.150.154/live/nxws.m3u8
 #EXTINF:-1 group-title="50.7香港频特" ,凤凰中文
 http://50.7.233.114:8278/phoenixtv_hd/playlist.m3u8
 #EXTINF:-1 group-title="50.7香港频特" ,凤凰资讯
@@ -103,12 +165,8 @@ http://50.7.233.114:8278/AEC/playlist.m3u8
 http://50.7.233.114:8278/Huahee/playlist.m3u8
 #EXTINF:-1 group-title="50.7台湾频特" ,寰宇新闻
 http://50.7.233.114:8278/huanyuxinwen_twn/playlist.m3u8
-#EXTINF:-1 group-title="50.7台湾频特" ,寰宇财经
-http://50.7.233.114:8278/huanyutaiwan_twn/playlist.m3u8
 #EXTINF:-1 group-title="50.7台湾频特" ,中天新闻
 http://50.7.233.114:8278/ctinews/playlist.m3u8
-#EXTINF:-1 group-title="50.7台湾频特" ,中天亚洲
-http://50.7.233.114:8278/ctiasia_twn/playlist.m3u8
 #EXTINF:-1 group-title="50.7台湾频特" ,中天娱乐
 http://50.7.233.114:8278/ctient/playlist.m3u8
 #EXTINF:-1 group-title="50.7台湾频特" ,中天综合
@@ -161,7 +219,9 @@ http://50.7.233.114:8278/ttv_taiwan/playlist.m3u8
 http://50.7.233.114:8278/ttvnews_twn/playlist.m3u8
 #EXTINF:-1 group-title="50.7台湾频特" ,公视台语
 http://50.7.233.114:8278/ctv2_twn/playlist.m3u8
-#EXTINF:-1 group-title="50.7台湾频特" ,三立闽南
+#EXTINF:-1 group-title="50.7台湾频特" ,三立新闻
+http://50.7.233.114:8278/ctiasia_twn/playlist.m3u8
+#EXTINF:-1 group-title="50.7台湾频特" ,三立台湾台
 http://50.7.233.114:8278/sanlitaiwan/playlist.m3u8
 #EXTINF:-1 group-title="50.7台湾频特" ,三立戏剧
 http://50.7.233.114:8278/sanlixiju_twn/playlist.m3u8
@@ -183,6 +243,8 @@ http://50.7.233.114:8278/badadrama/playlist.m3u8
 http://50.7.233.114:8278/badaentertain/playlist.m3u8
 #EXTINF:-1 group-title="50.7台湾频特" ,华艺综合
 http://50.7.233.114:8278/weishichinese_twn/playlist.m3u8
+#EXTINF:-1 group-title="50.7台湾频特" ,信吉
+http://50.7.233.114:8278/huanyutaiwan_twn/playlist.m3u8
 #EXTINF:-1 group-title="50.7台湾频特" ,大爱1台
 http://50.7.233.114:8278/daai_twn/playlist.m3u8
 #EXTINF:-1 group-title="50.7台湾频特" ,大爱2台
@@ -721,4 +783,3 @@ http://50.7.233.114:8278/tpbs_pat/playlist.m3u8
 http://50.7.233.114:8278/tptv_pat/playlist.m3u8
 #EXTINF:-1 group-title="50.7泰国频特" ,Workpoint
 http://50.7.233.114:8278/workpoint_pat/playlist.m3u8
-
