@@ -557,8 +557,6 @@ http://50.7.233.114:8278/Huahee/playlist.m3u8
 http://50.7.233.114:8278/huanyuxinwen_twn/playlist.m3u8
 #EXTINF:-1 group-title="50.7台湾频特" ,中天新闻
 http://50.7.233.114:8278/ctinews/playlist.m3u8
-#EXTINF:-1 group-title="50.7台湾频特" ,中天亚洲
-http://50.7.233.114:8278/ctiasia_twn/playlist.m3u8
 #EXTINF:-1 group-title="50.7台湾频特" ,中天娱乐
 http://50.7.233.114:8278/ctient/playlist.m3u8
 #EXTINF:-1 group-title="50.7台湾频特" ,中天综合
