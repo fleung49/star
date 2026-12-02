@@ -562,11 +562,11 @@ CCTV2,http://74.91.26.218:82/live/cctv2hd.m3u8
 CCTV3,http://173.208.234.146/live/cctv3.m3u8
 CCTV3,http://74.91.26.218:82/live/cctv3hd.m3u8
 CCTV4,http://173.208.234.146/live/cctv4.m3u8
-CCTV4,http://bztv.tvbus.cc:8081/cdnlive/cctv4.m3u8
+CCTV4,http://74.91.26.218:82/live/cctv4hd.m3u8
 CCTV5,http://173.208.234.146/live/cctv5.m3u8
-CCTV5,http://45.192.97.170:8880/play/393.m3u8
+CCTV5,http://mg.hmysapp.cn:177/偷源狗/咪咕央视/咪咕直连/cctv5.php?id=301
 CCTV5+,http://173.208.234.146/live/cctv5p.m3u8
-CCTV5+,http://45.192.97.170:8880/play/197.m3u8
+CCTV5+,http://mg.hmysapp.cn:177/偷源狗/咪咕央视/咪咕直连/cctv5p.php?id=301
 CCTV6,http://173.208.234.146/live/cctv6.m3u8
 CCTV6,http://74.91.26.218:82/live/cctv6hd.m3u8
 CCTV7,http://173.208.234.146/live/cctv7.m3u8
@@ -574,7 +574,7 @@ CCTV7,http://74.91.26.218:82/live/cctv7hd.m3u8
 CCTV8,http://173.208.234.146/live/cctv8.m3u8
 CCTV8,http://74.91.26.218:82/live/cctv8hd.m3u8
 CCTV9,http://173.208.234.146/live/cctv9.m3u8
-CCTV9,https://cdn16.123.rr.kg/163189/cctv9
+CCTV9,http://74.91.26.218:82/live/cctv9hd.m3u8
 CCTV10,http://173.208.234.146/live/cctv10.m3u8
 CCTV10,http://74.91.26.218:82/live/cctv10hd.m3u8
 CCTV11,http://173.208.234.146/live/cctv11.m3u8
@@ -583,13 +583,12 @@ CCTV12,http://173.208.234.146/live/cctv12.m3u8
 CCTV12,http://74.91.26.218:82/live/cctv12hd.m3u8
 CCTV13,http://173.208.234.146/live/cctv13.m3u8
 CCTV13,http://74.91.26.218:82/live/cctv13hd.m3u8
-CCTV13,http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
 CCTV14,http://173.208.234.146/live/cctv14.m3u8
-CCTV14,https://cdn16.123.rr.kg/163189/cctv14
+CCTV14,http://74.91.26.218:82/live/cctv14hd.m3u8
 CCTV15,http://173.208.234.146/live/cctv15.m3u8
-CCTV15,http://bztv.tvbus.cc:8081/cdnlive/cctv15.m3u8
+CCTV15,hhttp://74.91.26.218:82/live/cctv15hd.m3u8
 CCTV16,http://173.208.234.146/live/cctv16.m3u8
-CCTV16,http://bztv.tvbus.cc:8081/cdnlive/cctv16.m3u8
+CCTV16,http://mg.hmysapp.cn:177/偷源狗/咪咕央视/cctv16.php?id=301
 CCTV17,http://173.208.234.146/live/cctv17.m3u8
 CCTV17,http://74.91.26.218:82/live/cctv17hd.m3u8
 cctv4k,http://107.150.52.50:82/live/cctv4k.m3u8
@@ -696,6 +695,46 @@ FAIRCHILD WEST,http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1A:79
 FAITCHILD 1,http://167.88.62.43:64026/0.ts
 FAITCHILD 2,http://167.88.62.43:64022/0.ts
 FAIRCHILD 2,http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1A:79:7E:2F:ED&stream=90352
+
+⬇️广东台荔枝网,#genre#
+大湾区卫视台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=51
+大湾区卫视台,http://mg.hmysapp.cn:177/gdtv.php?id=51
+大湾区卫视（海外版）台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=46
+大湾区卫视（海外版）台,http://mg.hmysapp.cn:177/gdtv.php?id=46
+广东卫视台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=43
+广东卫视台,http://mg.hmysapp.cn:177/gdtv.php?id=43
+广东珠江台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=44
+广东珠江台,http://mg.hmysapp.cn:177/gdtv.php?id=44
+广东新闻台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=45
+广东新闻台,http://mg.hmysapp.cn:177/gdtv.php?id=45
+广东民生台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=48
+广东民生台,http://mg.hmysapp.cn:177/gdtv.php?id=48
+广东体育台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=47
+广东体育台,http://mg.hmysapp.cn:177/gdtv.php?id=47
+广东少儿台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=54
+广东少儿台,http://mg.hmysapp.cn:177/gdtv.php?id=54
+广东影视台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=53
+广东影视台,http://mg.hmysapp.cn:177/gdtv.php?id=53
+广东移动台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=74
+广东移动台,http://mg.hmysapp.cn:177/gdtv.php?id=74
+广东台经典剧台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=100
+广东台经典剧台,http://mg.hmysapp.cn:177/gdtv.php?id=100
+纪录片台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=94
+纪录片台,http://mg.hmysapp.cn:177/gdtv.php?id=94
+4K超高清台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=16
+4K超高清台,http://mg.hmysapp.cn:177/gdtv.php?id=16
+嘉佳卡通台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=66
+嘉佳卡通台,http://mg.hmysapp.cn:177/gdtv.php?id=66
+南方购物台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=42
+南方购物台,http://mg.hmysapp.cn:177/gdtv.php?id=42
+岭南戏曲台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=15
+岭南戏曲台,http://mg.hmysapp.cn:177/gdtv.php?id=15
+GRTN健康频道台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=99
+GRTN健康频道台,http://mg.hmysapp.cn:177/gdtv.php?id=99
+GRTN文化频道台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=75
+GRTN文化频道台,http://mg.hmysapp.cn:177/gdtv.php?id=75
+GRTN生活频道台,http://tv.8610000.cn:555/gdtv/gdtv.php?id=102
+GRTN生活频道台,http://mg.hmysapp.cn:177/gdtv.php?id=102
 
 广东频道,#genre#
 广东大湾区卫视,http://173.208.234.146/live/nfws.m3u8
