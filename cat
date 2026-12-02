@@ -1327,78 +1327,108 @@ http://tv.cloudcdn.me:80/live.ts?channelId=4240&uid=10223&deviceMac=00:1A:79:07:
 http://tv.cloudcdn.me:80/live.ts?channelId=126192&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn News" ,Weather Nation
 http://tv.cloudcdn.me:80/live.ts?channelId=127363&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
-#EXTINF:-1 group-title="📺primestreams LOS ANGELES" ,ABC KABC
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/109800.ts
-#EXTINF:-1 group-title="📺primestreams LOS ANGELES" ,CBS KCAL
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/109404.ts
-#EXTINF:-1 group-title="📺primestreams LOS ANGELES" ,CBS KCBS
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/109405.ts
-#EXTINF:-1 group-title="📺primestreams LOS ANGELES" ,CW KTLA
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/98469.ts
-#EXTINF:-1 group-title="📺primestreams LOS ANGELES" ,FOX KTTV
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/109511.ts
-#EXTINF:-1 group-title="📺primestreams LOS ANGELES" ,NBC KNBC
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/109603.ts
-#EXTINF:-1 group-title="📺primestreams NEWS" ,ABC News Live
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/119030.ts
-#EXTINF:-1 group-title="📺primestreams NEWS" ,AccuWeather
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/114265.ts
-#EXTINF:-1 group-title="📺primestreams NEWS" ,Aljazeera
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/119442.ts
-#EXTINF:-1 group-title="📺primestreams NEWS" ,BBC America
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/1329.ts
-#EXTINF:-1 group-title="📺primestreams NEWS" ,BBC World News
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/109111.ts
-#EXTINF:-1 group-title="📺primestreams NEWS" ,Bloomberg
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/30274.ts
-#EXTINF:-1 group-title="📺primestreams NEWS" ,CCTV4
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/119452.ts
-#EXTINF:-1 group-title="📺primestreams NEWS" ,CGTN Documentary
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/110127.ts
-#EXTINF:-1 group-title="📺primestreams NEWS" ,CNBC
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/1346.ts
-#EXTINF:-1 group-title="📺primestreams NEWS" ,CNBC World
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/91153.ts
-#EXTINF:-1 group-title="📺primestreams NEWS" ,CNN
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/1347.ts
-#EXTINF:-1 group-title="📺primestreams NEWS" ,CNN
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/36923.ts
-#EXTINF:-1 group-title="📺primestreams NEWS" ,CNN INTERNATIONAL
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/109883.ts
-#EXTINF:-1 group-title="📺primestreams NEWS" ,Fox Business
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/27167.ts
-#EXTINF:-1 group-title="📺primestreams NEWS" ,Fox News
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/31684.ts
-#EXTINF:-1 group-title="📺primestreams NEWS" ,Fox Weather
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/118687.ts
-#EXTINF:-1 group-title="📺primestreams NEWS" ,France 24
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/119471.ts
-#EXTINF:-1 group-title="📺primestreams NEWS" ,HLN
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/38633.ts
-#EXTINF:-1 group-title="📺primestreams NEWS" ,MSNBC
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/30001.ts
-#EXTINF:-1 group-title="📺primestreams NEWS" ,Newsmax
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/90392.ts
-#EXTINF:-1 group-title="📺primestreams NEWS" ,Newsmax 2
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/90393.ts
-#EXTINF:-1 group-title="📺primestreams NEWS" ,NewsNation
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/99458.ts
-#EXTINF:-1 group-title="📺primestreams NEWS" ,RTE NEWS
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/98809.ts
-#EXTINF:-1 group-title="📺primestreams NEWS" ,SKY NEWS
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/120391.ts
-#EXTINF:-1 group-title="📺primestreams NEWS" ,The Weather Channel
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/1454.ts
-#EXTINF:-1 group-title="📺primestreams NEWS" ,FANDUEL RACING
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/97589.ts
-#EXTINF:-1 group-title="📺primestreams NEWS" ,FANDUEL TV
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/35449.ts
-#EXTINF:-1 group-title="📺primestreams NEWS" ,TYT Network
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/117499.ts
-#EXTINF:-1 group-title="📺primestreams NEWS" ,Weather Nation
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/90389.ts
-#EXTINF:-1 group-title="📺primestreams NEWS" ,Yahoo Finance
-http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/118679.ts
+#EXTINF:-1 group-title="📺fit NEWS" ,KABC
+http://flordecota.fit:80/042539835803296/NjznEfPN17/213872
+#EXTINF:-1 group-title="📺fit NEWS" ,KCAL
+http://flordecota.fit:80/042539835803296/NjznEfPN17/213994
+#EXTINF:-1 group-title="📺fit NEWS" ,CBSN LAX
+http://flordecota.fit:80/042539835803296/NjznEfPN17/1032473
+#EXTINF:-1 group-title="📺fit NEWS" ,KCBS
+http://flordecota.fit:80/042539835803296/NjznEfPN17/213933
+#EXTINF:-1 group-title="📺fit NEWS" ,KTLA
+http://flordecota.fit:80/042539835803296/NjznEfPN17/30435
+#EXTINF:-1 group-title="📺fit NEWS" ,KTLA
+http://flordecota.fit:80/042539835803296/NjznEfPN17/1321712
+#EXTINF:-1 group-title="📺fit NEWS" ,KNBC
+http://flordecota.fit:80/042539835803296/NjznEfPN17/1063022
+#EXTINF:-1 group-title="📺fit NEWS" ,KNBC
+http://flordecota.fit:80/042539835803296/NjznEfPN17/1063014
+#EXTINF:-1 group-title="📺fit NEWS" ,KNBC
+http://flordecota.fit:80/042539835803296/NjznEfPN17/214133
+#EXTINF:-1 group-title="📺fit NEWS" ,KTTV
+http://flordecota.fit:80/042539835803296/NjznEfPN17/214418
+#EXTINF:-1 group-title="📺fit NEWS" ,SPECTRUM NEWS 1 LOS ANGELES
+http://flordecota.fit:80/042539835803296/NjznEfPN17/1284290
+#EXTINF:-1 group-title="📺fit NEWS" ,ABC NEWS LIVE
+http://flordecota.fit:80/042539835803296/NjznEfPN17/248840
+#EXTINF:-1 group-title="📺fit NEWS" ,ACCU WEATHER
+http://flordecota.fit:80/042539835803296/NjznEfPN17/71503
+#EXTINF:-1 group-title="📺fit NEWS" ,ALJAZEERA
+http://flordecota.fit:80/042539835803296/NjznEfPN17/243953
+#EXTINF:-1 group-title="📺fit NEWS" ,ALJAZEERA
+http://flordecota.fit:80/042539835803296/NjznEfPN17/55783
+#EXTINF:-1 group-title="📺fit NEWS" ,BBC NEWS
+http://flordecota.fit:80/042539835803296/NjznEfPN17/21334
+#EXTINF:-1 group-title="📺fit NEWS" ,BBC NEWS
+http://flordecota.fit:80/042539835803296/NjznEfPN17/1382478
+#EXTINF:-1 group-title="📺fit NEWS" ,Bloomberg TV
+http://flordecota.fit:80/042539835803296/NjznEfPN17/17698
+#EXTINF:-1 group-title="📺fit NEWS" ,Bloomberg TV
+http://flordecota.fit:80/042539835803296/NjznEfPN17/108866
+#EXTINF:-1 group-title="📺fit NEWS" ,CBC NEWS
+http://flordecota.fit:80/042539835803296/NjznEfPN17/42967
+#EXTINF:-1 group-title="📺fit NEWS" ,CBC NEWS
+http://flordecota.fit:80/042539835803296/NjznEfPN17/30521
+#EXTINF:-1 group-title="📺fit NEWS" ,CBS NEWS 24/7
+http://kytv.xyz:80/live/brendan1/brendan1/517979.ts
+#EXTINF:-1 group-title="📺fit NEWS" ,CGTN
+http://flordecota.fit/042539835803296/NjznEfPN17/1027974
+#EXTINF:-1 group-title="📺fit NEWS" ,CGTN
+http://flordecota.fit/042539835803296/NjznEfPN17/1027922
+#EXTINF:-1 group-title="📺fit NEWS" ,CGTN DOCUMENTARY
+http://flordecota.fit/042539835803296/NjznEfPN17/110189
+#EXTINF:-1 group-title="📺fit NEWS" ,CNN
+http://flordecota.fit:80/042539835803296/NjznEfPN17/76564
+#EXTINF:-1 group-title="📺fit NEWS" ,CNN
+http://flordecota.fit:80/042539835803296/NjznEfPN17/71493
+#EXTINF:-1 group-title="📺fit NEWS" ,CNN INTL
+http://flordecota.fit:80/042539835803296/NjznEfPN17/108844
+#EXTINF:-1 group-title="📺fit NEWS" ,CNN INTL
+http://flordecota.fit:80/042539835803296/NjznEfPN17/110192
+#EXTINF:-1 group-title="📺fit NEWS" ,CNBC
+http://flordecota.fit:80/042539835803296/NjznEfPN17/71485
+#EXTINF:-1 group-title="📺fit NEWS" ,CNBC
+http://flordecota.fit:80/042539835803296/NjznEfPN17/30506
+#EXTINF:-1 group-title="📺fit NEWS" ,CP24
+http://flordecota.fit:80/042539835803296/NjznEfPN17/30497
+#EXTINF:-1 group-title="📺fit NEWS" ,CP24
+http://flordecota.fit:80/042539835803296/NjznEfPN17/796341
+#EXTINF:-1 group-title="📺fit NEWS" ,FOX BUSINESS
+http://flordecota.fit:80/042539835803296/NjznEfPN17/796341
+#EXTINF:-1 group-title="📺fit NEWS" ,FOX BUSINESS
+http://flordecota.fit:80/042539835803296/NjznEfPN17/110223
+#EXTINF:-1 group-title="📺fit NEWS" ,FOX NEWS
+http://flordecota.fit:80/042539835803296/NjznEfPN17/71487
+#EXTINF:-1 group-title="📺fit NEWS" ,FOX NEWS
+http://flordecota.fit:80/042539835803296/NjznEfPN17/1084575
+#EXTINF:-1 group-title="📺fit NEWS" ,FOX NEWS LIVE NOW
+http://flordecota.fit:80/042539835803296/NjznEfPN17/957038
+#EXTINF:-1 group-title="📺fit NEWS" ,FOX WEATHER
+http://flordecota.fit:80/042539835803296/NjznEfPN17/521134
+#EXTINF:-1 group-title="📺fit NEWS" ,MSNBC
+http://flordecota.fit:80/042539835803296/NjznEfPN17/1383250
+#EXTINF:-1 group-title="📺fit NEWS" ,MSNBC
+http://flordecota.fit:80/042539835803296/NjznEfPN17/71491
+#EXTINF:-1 group-title="📺fit NEWS" ,NEWSNATION
+http://flordecota.fit/042539835803296/NjznEfPN17/332166
+#EXTINF:-1 group-title="📺fit NEWS" ,NEWSMAX
+http://flordecota.fit/042539835803296/NjznEfPN17/169717
+#EXTINF:-1 group-title="📺fit NEWS" ,RT NEWS
+http://flordecota.fit/042539835803296/NjznEfPN17/773812
+#EXTINF:-1 group-title="📺fit NEWS" ,RTE NEWS
+http://flordecota.fit/042539835803296/NjznEfPN17/17392
+#EXTINF:-1 group-title="📺fit NEWS" ,SKY NEWS
+http://flordecota.fit/042539835803296/NjznEfPN17/980439
+#EXTINF:-1 group-title="📺fit NEWS" ,SKY NEWS
+http://flordecota.fit/042539835803296/NjznEfPN17/41680
+#EXTINF:-1 group-title="📺fit NEWS" ,TRT WORLD
+http://flordecota.fit/042539835803296/NjznEfPN17/1057185
+#EXTINF:-1 group-title="📺fit NEWS" ,TRT WORLD
+http://flordecota.fit/042539835803296/NjznEfPN17/1057185
+#EXTINF:-1 group-title="📺fit NEWS" ,THE WEATHER CHANNEL
+http://flordecota.fit/042539835803296/NjznEfPN17/71504
+#EXTINF:-1 group-title="📺fit NEWS" ,TVG
+http://flordecota.fit/042539835803296/NjznEfPN17/71978
 #EXTINF:-1 group-title="💓💓primex LOS ANGELES" ,KABC
 https://primexclusive.day:443/1444576/5450985/24250
 #EXTINF:-1 group-title="💓💓primex LOS ANGELES" ,KCAL
