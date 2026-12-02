@@ -2588,45 +2588,58 @@ TRT WORLD,http://kytv.xyz:80/live/1Ray1842/xWtyyTVfFY/848963.ts
 THE WEATHER CHANNEL,http://kstv.us:8080/live/stephanierb/5494609031/22464.ts
 THE WEATHER CHANNEL,http://kytv.xyz:80/live/brendan1/brendan1/175945.ts
 
-primestreams LOS ANGELES,#genre#
-ABC KABC,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/109800.ts
-CBS KCAL,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/109404.ts
-CBS KCBS,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/109405.ts
-CW KTLA,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/98469.ts
-FOX KTTV,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/109511.ts
-NBC KNBC,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/109603.ts
-
-primestreams NEWS,#genre#
-ABC News Live,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/119030.ts
-AccuWeather,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/114265.ts
-Aljazeera,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/119442.ts
-BBC America,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/1329.ts
-BBC World News,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/109111.ts
-Bloomberg,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/30274.ts
-CCTV4,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/119452.ts
-CGTN Documentary,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/110127.ts
-CNBC,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/1346.ts
-CNBC World,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/91153.ts
-CNN,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/1347.ts
-CNN,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/36923.ts
-CNN INTERNATIONAL,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/109883.ts
-Fox Business,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/27167.ts
-Fox News,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/31684.ts
-Fox Weather,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/118687.ts
-France 24,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/119471.ts
-HLN,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/38633.ts
-MSNBC,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/30001.ts
-Newsmax,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/90392.ts
-Newsmax 2,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/90393.ts
-NewsNation,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/99458.ts
-RTE NEWS,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/98809.ts
-SKY NEWS,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/120391.ts
-The Weather Channel,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/1454.ts
-FANDUEL RACING,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/97589.ts
-FANDUEL TV,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/35449.ts
-TYT Network,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/117499.ts
-Weather Nation,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/90389.ts
-Yahoo Finance,http://primestreams.tv:826/live/1ARbE2L7ak/ezfQtdrB3J/118679.ts
+fit NEWS,#genre#
+KABC,http://flordecota.fit:80/042539835803296/NjznEfPN17/213872
+KCAL,http://flordecota.fit:80/042539835803296/NjznEfPN17/213994
+CBSN LAX,http://flordecota.fit:80/042539835803296/NjznEfPN17/1032473
+KCBS,http://flordecota.fit:80/042539835803296/NjznEfPN17/213933
+KTLA,http://flordecota.fit:80/042539835803296/NjznEfPN17/30435
+KTLA,http://flordecota.fit:80/042539835803296/NjznEfPN17/1321712
+KNBC,http://flordecota.fit:80/042539835803296/NjznEfPN17/1063022
+KNBC,http://flordecota.fit:80/042539835803296/NjznEfPN17/1063014
+KNBC,http://flordecota.fit:80/042539835803296/NjznEfPN17/214133
+KTTV,http://flordecota.fit:80/042539835803296/NjznEfPN17/214418
+SPECTRUM NEWS 1 LOS ANGELES,http://flordecota.fit:80/042539835803296/NjznEfPN17/1284290
+ABC NEWS LIVE,http://flordecota.fit:80/042539835803296/NjznEfPN17/248840
+ACCU WEATHER,http://flordecota.fit:80/042539835803296/NjznEfPN17/71503
+ALJAZEERA,http://flordecota.fit:80/042539835803296/NjznEfPN17/243953
+ALJAZEERA,http://flordecota.fit:80/042539835803296/NjznEfPN17/55783
+BBC NEWS,http://flordecota.fit:80/042539835803296/NjznEfPN17/21334
+BBC NEWS,http://flordecota.fit:80/042539835803296/NjznEfPN17/1382478
+Bloomberg TV,http://flordecota.fit:80/042539835803296/NjznEfPN17/17698
+Bloomberg TV,http://flordecota.fit:80/042539835803296/NjznEfPN17/108866
+CBC NEWS,http://flordecota.fit:80/042539835803296/NjznEfPN17/42967
+CBC NEWS,http://flordecota.fit:80/042539835803296/NjznEfPN17/30521
+CBS NEWS 24/7,http://kytv.xyz:80/live/brendan1/brendan1/517979.ts
+CGTN,http://flordecota.fit/042539835803296/NjznEfPN17/1027974
+CGTN,http://flordecota.fit/042539835803296/NjznEfPN17/1027922
+CGTN DOCUMENTARY,http://flordecota.fit/042539835803296/NjznEfPN17/110189
+CNN,http://flordecota.fit:80/042539835803296/NjznEfPN17/76564
+CNN,http://flordecota.fit:80/042539835803296/NjznEfPN17/71493
+CNN INTL,http://flordecota.fit:80/042539835803296/NjznEfPN17/108844
+CNN INTL,http://flordecota.fit:80/042539835803296/NjznEfPN17/110192
+CNBC,http://flordecota.fit:80/042539835803296/NjznEfPN17/71485
+CNBC,http://flordecota.fit:80/042539835803296/NjznEfPN17/30506
+CP24,http://flordecota.fit:80/042539835803296/NjznEfPN17/30497
+CP24,http://flordecota.fit:80/042539835803296/NjznEfPN17/796341
+FOX BUSINESS,http://flordecota.fit:80/042539835803296/NjznEfPN17/796341
+FOX BUSINESS,http://flordecota.fit:80/042539835803296/NjznEfPN17/110223
+FOX NEWS,http://flordecota.fit:80/042539835803296/NjznEfPN17/71487
+FOX NEWS,http://flordecota.fit:80/042539835803296/NjznEfPN17/1084575
+FOX NEWS LIVE NOW,http://flordecota.fit:80/042539835803296/NjznEfPN17/957038
+FOX WEATHER,http://flordecota.fit:80/042539835803296/NjznEfPN17/521134
+MSNBC,http://flordecota.fit:80/042539835803296/NjznEfPN17/1383250
+MSNBC,http://flordecota.fit:80/042539835803296/NjznEfPN17/71491
+NEWSNATION,http://flordecota.fit/042539835803296/NjznEfPN17/332166
+NEWSMAX,hhttp://flordecota.fit/042539835803296/NjznEfPN17/169717
+RT NEWS,http://flordecota.fit/042539835803296/NjznEfPN17/773812
+RTE NEWS,http://flordecota.fit/042539835803296/NjznEfPN17/17392
+SKY NEWS,http://flordecota.fit/042539835803296/NjznEfPN17/980439
+SKY NEWS,http://flordecota.fit/042539835803296/NjznEfPN17/41680
+TRT WORLD,http://flordecota.fit/042539835803296/NjznEfPN17/1057185
+TRT WORLD,http://flordecota.fit/042539835803296/NjznEfPN17/1057185
+THE WEATHER CHANNEL,http://flordecota.fit/042539835803296/NjznEfPN17/71504
+TVG,http://flordecota.fit/042539835803296/NjznEfPN17/71978
 
 primex LOS ANGELES,#genre#
 KABC,https://primexclusive.day:443/1444576/5450985/24250
