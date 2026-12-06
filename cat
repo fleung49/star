@@ -1,394 +1,6 @@
 #EXTM3U
 #EXTM3U x-tvg-url="https://assets.livednow.com/epg.xml"
 #EXTM3U x-tvg-url="https://epg.ott-app.cc/xmltv.php"
-#EXTINF:-1 group-title="☘️206央视" ,CCTV1
-http://206.187.210.30/sf/nn/nnyy.php?t=央视频道&id=CCTV-1综合&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206央视" ,CCTV2
-http://206.187.210.30/sf/nn/nnyy.php?t=央视频道&id=CCTV-2财经&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206央视" ,CCTV3
-http://206.187.210.30/sf/nn/nnyy.php?t=央视频道&id=CCTV-3综艺&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206央视" ,CCTV4
-http://206.187.210.30/sf/nn/nnyy.php?t=央视频道&id=CCTV-4中文国际&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206央视" ,CCTV5
-http://206.187.210.30/sf/nn/nnyy.php?t=央视频道&id=CCTV-5体育&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206央视" ,CCTV5+
-http://206.187.210.30/sf/nn/nnyy.php?t=央视频道&id=CCTV-5%2B体育赛事&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206央视" ,CCTV6
-http://206.187.210.30/sf/nn/nnyy.php?t=央视频道&id=CCTV-6电影&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206央视" ,CCTV7
-http://206.187.210.30/sf/nn/nnyy.php?t=央视频道&id=CCTV-7国防军事&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206央视" ,CCTV8
-http://206.187.210.30/sf/nn/nnyy.php?t=央视频道&id=CCTV-8电视剧&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206央视" ,CCTV9
-http://206.187.210.30/sf/nn/nnyy.php?t=央视频道&id=CCTV-9纪录&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206央视" ,CCTV10
-http://206.187.210.30/sf/nn/nnyy.php?t=央视频道&id=CCTV-10科教&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206央视" ,CCTV11
-http://206.187.210.30/sf/nn/nnyy.php?t=央视频道&id=CCTV-11戏曲&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206央视" ,CCTV12
-http://206.187.210.30/sf/nn/nnyy.php?t=央视频道&id=CCTV-12社会与法&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206央视" ,CCTV13
-http://206.187.210.30/sf/nn/nnyy.php?t=央视频道&id=CCTV-13新闻&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206央视" ,CCTV14
-http://206.187.210.30/sf/nn/nnyy.php?t=央视频道&id=CCTV-14少儿&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206央视" ,CCTV15
-http://206.187.210.30/sf/nn/nnyy.php?t=央视频道&id=CCTV-15音乐&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206央视" ,CCTV16
-http://206.187.210.30/sf/nn/nnyy.php?t=央视频道&id=CCTV-16奥林匹克&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206央视" ,CCTV17
-http://206.187.210.30/sf/nn/nnyy.php?t=央视频道&id=CCTV-17农业农村&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,凤凰中文
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=凤凰中文&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,凤凰资讯
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=凤凰资讯&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,凤凰香港
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=凤凰香港&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,凤凰澳洲
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=凤凰澳洲&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,凤凰电影
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=凤凰电影&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-无线新闻
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-无线新闻&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-无线新闻(北美)
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-无线新闻(北美)&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-明珠
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-明珠&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB_Plus
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB_Plus&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-翡翠
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-翡翠&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-翡翠(新加坡)
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-翡翠(新加坡)&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-翡翠(越南)
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-翡翠(越南)&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-翡翠剧集
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-翡翠剧集&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-娱乐新闻
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-娱乐新闻&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-黄金华剧
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-黄金华剧&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-千禧经典
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-千禧经典&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-生活
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-生活&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-亚洲剧
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-亚洲剧&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-华语剧
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-华语剧&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-粤语片
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-粤语片&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-粤语片(澳洲)
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-粤语片(澳洲)&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-戏曲
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-戏曲&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-翡翠一台
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-翡翠一台&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-翡翠娱乐
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-翡翠娱乐&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-明珠剧集
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-明珠剧集&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-黄金翡翠
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-黄金翡翠&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-翡翠综合
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-翡翠综合&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-J1
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-J1&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-体育
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-体育&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-奖门人
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-奖门人&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-识叹
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-识叹&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-煲剧
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-煲剧&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-剧场
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-剧场&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-话当年
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-话当年&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-金曲
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-金曲&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-识食
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-识食&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-EYT
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-EYT&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-少儿
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-少儿&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-SUPER_FREE
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-SUPER_FREE&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-星河(国)
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-星河(国)&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-星河(粤)
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-星河(粤)&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-武侠(国)
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-武侠(国)&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,TVB-武侠(粤)
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=TVB-武侠(粤)&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,mySUPER直播足球2台
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=mySUPER直播足球2台&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,mySUPER直播足球3台
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=mySUPER直播足球3台&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,mySUPER直播足球4台
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=mySUPER直播足球4台&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,mySUPER直播足球5台
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=mySUPER直播足球5台&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,mySUPER直播足球6台
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=mySUPER直播足球6台&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,HOY76
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=HOY76&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,HOY77
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=HOY77&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,HOY78
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=HOY78&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,ViuTV
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=ViuTV&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,ViuTV6
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=ViuTV6&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,viu剧集
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=viu剧集&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,Now-新闻
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=Now-新闻&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,Now-财经
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=Now-财经&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,Now-华剧
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=Now-华剧&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,Now体育
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=Now体育&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,Now-星影(国)
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=Now-星影(国)&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,Now-星影(粤)
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=Now-星影(粤)&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,Now-爆谷(国)
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=Now-爆谷(国)&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,Now-爆谷(粤)
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=Now-爆谷(粤)&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,Now英超
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=Now英超&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,Now_sport1
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=Now_sport1&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,Now_sport2
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=Now_sport2&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,Now_sport3
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=Now_sport3&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,Now_sport4
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=Now_sport4&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,Now_sport5
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=Now_sport5&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,Now_sport6
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=Now_sport6&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,Now_sport7
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=Now_sport7&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,NowPlus
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=NowPlus&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,NowSports英超1
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=NowSport英超1&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,NowSports英超2
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=NowSports英超2&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,NowSports英超3
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=NowSports英超3&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,NowSports英超4
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=NowSports英超4&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,NowSports英超5
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=NowSports英超5&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,NowSports英超7
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=NowSports英超7&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,RTHK31
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=RTHK31&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,RTHK32
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=RTHK32&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,天映频道
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=天映频道&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,天映经典
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=天映经典&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,天映经典2
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=天映经典2&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,美亚电影(国)
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=美亚电影(国)&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,美亚电影(粤)
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=美亚电影(粤)&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,美亚电影(国)
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=美亚电影(国)&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,PopC电影
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=PopC电影&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206香港" ,Thrill
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【香港区】&id=Thrill&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,壹新闻
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=壹新闻&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,壹電影
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=壹電影&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,寰宇新闻
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=寰宇新闻&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,镜新闻
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=镜新闻&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,中天新闻
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=中天新闻&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,中天娱乐
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=中天娱乐&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,中天综合
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=中天综合&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,中视经典
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=中视经典&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,中视新闻
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=中视新闻&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,中视菁采
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=中视菁采&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,中视
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=中视&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,TVBS
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=TVBS&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,TVBS欢乐
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=TVBS欢乐&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,TVBS精采
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=TVBS精采&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,TVBS新闻
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=TVBS新闻&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,东森新闻
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=东森新闻&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,东森综合
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=东森综合&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,东森戏剧
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=东森戏剧&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,东森电影
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=东森电影&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,东森洋片
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=东森洋片&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,三立新闻
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=三立新闻&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,三立iNEWS
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=三立iNEWS&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,三立戏剧
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=三立戏剧&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,三立综合
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=三立综合&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,三立台湾
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=三立台湾&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,三立都会
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=三立都会&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,非凡新闻
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=非凡新闻&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,年代MUCH
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=年代MUCH&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,公视
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=公视&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,公视戏剧
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=公视戏剧&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,台视
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=台视&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,台视综合
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=台视综合&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,台视新闻
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=台视新闻&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,华视
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=华视&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,华视新闻
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=华视新闻&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,民视
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=民视&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,民视综艺
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=民视综艺&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,民视影剧
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=民视影剧&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,民视旅遊
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=民视旅遊&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,八大第一
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=八大第一&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,八大综合
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=八大综合&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,八大戏剧
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=八大戏剧&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,八大精采
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=八大精采&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,八大综艺
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=八大综艺&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,華藝MBC綜合台
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=華藝MBC綜合台&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,霹雳台湾
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=霹雳台湾&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,猪哥亮歌厅秀
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=猪哥亮歌厅秀&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,爱尔达综合
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=爱尔达综合&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,爱尔达影剧
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=爱尔达影剧&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,爱尔达日韩
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=爱尔达日韩&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,爱尔达体育1
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=爱尔达体育1&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,爱尔达体育2
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=爱尔达体育2&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,爱尔达体育3
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=爱尔达体育3&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,爱尔达体育4
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=爱尔达体育4&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,爱尔达体育Max1
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=爱尔达体育Max1&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,爱尔达体育Max2
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=爱尔达体育Max2&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,爱尔达体育Max3
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=爱尔达体育Max3&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,爱尔达体育Max4
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=爱尔达体育Max4&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,靖天电影
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=靖天电影&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,靖天综合
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=靖天综合&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,靖天资讯
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=靖天资讯&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,靖天戏剧
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=靖天戏剧&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,靖天欢乐
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=靖天欢乐&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,靖天日本
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=靖天日本&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,靖天育乐
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=靖天育乐&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,龙华日韩
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=龙华日韩&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,龙华偶像
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=龙华偶像&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,龙华戏剧
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=龙华戏剧&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,龙华洋片
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=龙华洋片&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,龙华电影
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=龙华电影&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,龙华经典
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=龙华经典&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,靖洋戏剧
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=靖洋戏剧&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,纬来电影
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=纬来电影&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,纬来体育
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=纬来体育&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,好莱乌电影
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=好莱乌电影&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,FGM_gold电影
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=FGM_gold电影&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,amc电影
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=amc电影&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,ASIA亚洲旅游
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=ASIA亚洲旅游&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,博斯無限台
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=博斯無限台&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,博斯網球台
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=博斯網球台&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,博斯高球一台
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=博斯高球一台&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,博斯無限二台
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=博斯無限二台&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,博斯魅力網
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=中天娱乐&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,龙翔时代
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=龙翔时代&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,博斯高球2
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=博斯高球2&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,博斯运动2
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=博斯运动2&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,博斯运动1
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=博斯运动1&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,智林体育
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=智林体育&l=2&any=1&key=888
-#EXTINF:-1 group-title="☘️206台湾" ,博斯网球
-http://206.187.210.30/sf/nn/nnyy.php?t=中国【台湾省】&id=博斯网球&l=2&any=1&key=888
 #EXTINF:-1 group-title="50.7央视频特" ,CCTV1
 http://50.7.233.114:8278/cctv1/playlist.m3u8
 #EXTINF:-1 group-title="50.7央视频特" ,CCTV2
@@ -913,522 +525,253 @@ http://2k.tstvs.com/live/047306b75f/b5a06cc482d6/626874.ts
 http://2k.tstvs.com/live/047306b75f/b5a06cc482d6/626873.ts
 #EXTINF:-1 group-title="🎀2K MIX" ,TSN 5
 http://2k.tstvs.com/live/047306b75f/b5a06cc482d6/626872.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,无线新闻
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58592.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,无线新闻
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58596.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,TVBJ1
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58588.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,TVB1
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58589.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,TVB1
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58594.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,TVB DRAMA
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58591.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,TVBE
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58593.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,凤凰美洲
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58610.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,凤凰美洲
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58600.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,凤凰资讯
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58611.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,凤凰资讯
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58601.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,CCTV4 美洲
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58615.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,CCTV4 美洲
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58638.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,CCTV15
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58616.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,CCTV 娱乐
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58618.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,CCTV 戏曲
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58619.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,CGTN
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58637.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,GREAT WALL ELITE
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58629.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,中国电影
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58624.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,华夏电视
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58633.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,海峡卫视
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58627.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,安徽国际
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58620.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,北京国际
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58621.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,东方国际
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58626.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,江苏国际
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58632.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,江苏新闻
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58646.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,深圳国际
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58634.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,浙江国际
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58635.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,华视
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/59155.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,东森中国台
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/59156.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,东森戏剧
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/59157.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,东森财经美洲
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/59158.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,东森卫视美洲
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/59159.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,东森美洲
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/59160.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,三立国际
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/59163.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,台视综合
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/59166.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,台视新闻
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/59168.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,TVBS ASIA
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58598.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,TVBS ASIA
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/59167.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,TVBS ASIA
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58590.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,YOYO TV
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/59169.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,HUB SPORTS 1
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58573.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,HUB SPORTS 2
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58574.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,HUB SPORTS 3
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58575.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,BEIN SPORTS 1
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58577.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,BEIN SPORTS 2
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58578.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,BEIN SPORTS 3
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58579.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,BEIN SPORTS 1 PH
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/59494.ts
-#EXTINF:-1 group-title="📺OIIB CN" ,BEIN SPORTS 3 PH
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/59493.ts
-#EXTINF:-1 group-title="📺OTTB NEWS" ,KABC
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/19651.ts
-#EXTINF:-1 group-title="📺OTTB NEWS" ,KCBS
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/19862.ts
-#EXTINF:-1 group-title="📺OTTB NEWS" ,KCAL
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/19865.ts
-#EXTINF:-1 group-title="📺OTTB NEWS" ,KNBC
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/20318.ts
-#EXTINF:-1 group-title="📺OTTB NEWS" ,KTLA
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/13435.ts
-#EXTINF:-1 group-title="📺OTTB NEWS" ,KTLA
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/25203.ts
-#EXTINF:-1 group-title="📺OTTB NEWS" ,KTTV
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/20092.ts
-#EXTINF:-1 group-title="📺OTTB NEWS" ,SPECTRUM NEWS 1 SO CAL
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/13515.ts
-#EXTINF:-1 group-title="📺OTTB NEWS" ,ABC News Live
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/13424.ts
-#EXTINF:-1 group-title="📺OTTB NEWS" ,ACCU WEATHER
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/1439980.ts
-#EXTINF:-1 group-title="📺OTTB NEWS" ,ALJAZEERA
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/56147.ts
-#EXTINF:-1 group-title="📺OTTB NEWS" ,BLOOMBERG
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/1440017.ts
-#EXTINF:-1 group-title="📺OTTB NEWS" ,BBC WORLD NEWS
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/1440004.ts
-#EXTINF:-1 group-title="📺OTTB NEWS" ,CBS NEWS 24/7
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/13433.ts
-#EXTINF:-1 group-title="📺OTTB NEWS" ,CGTN
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/1369791.ts
-#EXTINF:-1 group-title="📺OTTB NEWS" ,CGTN
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/58622.ts
-#EXTINF:-1 group-title="📺OTTB NEWS" ,CGTN DOCUMENTARY
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/44693.ts
-#EXTINF:-1 group-title="📺OTTB NEWS" ,CNBC
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/13444.ts
-#EXTINF:-1 group-title="📺OTTB NEWS" ,CNBC WORLD
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/13445.ts
-#EXTINF:-1 group-title="📺OTTB NEWS" ,CNN
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/13442.ts
-#EXTINF:-1 group-title="📺OTTB NEWS" ,CNN INTL
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/36876.ts
-#EXTINF:-1 group-title="📺OTTB NEWS" ,DW
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/44698.ts
-#EXTINF:-1 group-title="📺OTTB NEWS" ,FOX BUSINESS
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/1440106.ts
-#EXTINF:-1 group-title="📺OTTB NEWS" ,FOX NEWS CHANNEL
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/1440107.ts
-#EXTINF:-1 group-title="📺OTTB NEWS" ,FOX Weather
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/1440112.ts
-#EXTINF:-1 group-title="📺OTTB NEWS" ,FRANCE 24
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/36894.ts
-#EXTINF:-1 group-title="📺OTTB NEWS" ,MSNBC
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/1440197.ts
-#EXTINF:-1 group-title="📺OTTB NEWS" ,NBC News Now
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/29220.ts
-#EXTINF:-1 group-title="📺OTTB NEWS" ,REUTERS 60
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/14416.ts
-#EXTINF:-1 group-title="📺OTTB NEWS" ,SKY NEWS
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/36750.ts
-#EXTINF:-1 group-title="📺OTTB NEWS" ,THE WEATHER CHANNEL
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/13396.ts
-#EXTINF:-1 group-title="📺OTTB NEWS" ,TVG
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/13409.ts
-#EXTINF:-1 group-title="📺OTTB NEWS" ,TVG2
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/13410.ts
-#EXTINF:-1 group-title="📺OTTB NEWS" ,TVG/FANDUELTV
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/13628.ts
-#EXTINF:-1 group-title="📺OTTB NEWS" ,YAHOO FINANCE
-http://mtayeh.ottb.xyz/live/774710333494/659822672281/1440367.ts
+
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,凤凰中文
-http://tv.cloudcdn.me:80/live.ts?channelId=133041&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=133041&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,凤凰资讯
-http://tv.cloudcdn.me:80/live.ts?channelId=133100&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=133100&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,TVB星河
-http://tv.cloudcdn.me:80/live.ts?channelId=133057&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=133057&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,TVB星河
-http://tv.cloudcdn.me:80/live.ts?channelId=133059&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=133059&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,TVB娱乐新闻台
-http://tv.cloudcdn.me:80/live.ts?channelId=132168&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=132168&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,明珠台
-http://tv.cloudcdn.me:80/live.ts?channelId=133058&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=133058&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,天映经典
-http://tv.cloudcdn.me:80/live.ts?channelId=133120&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=133120&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,天映频道
-http://tv.cloudcdn.me:80/live.ts?channelId=93754&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=93754&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,TVBS ASIA
-http://tv.cloudcdn.me:80/live.ts?channelId=132170&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=132170&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,ARIRANG
-http://tv.cloudcdn.me:80/live.ts?channelId=133069&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=133069&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,ASTRO AEC
-http://tv.cloudcdn.me:80/live.ts?channelId=132479&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=132479&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,ASTRO AOD
-http://tv.cloudcdn.me:80/live.ts?channelId=132147&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=132147&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,ASTRO ARENA 1
-http://tv.cloudcdn.me:80/live.ts?channelId=93729&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=93729&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,ASTRO ARENA 2
-http://tv.cloudcdn.me:80/live.ts?channelId=132148&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=132148&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,ASTRO ARENA BOLA 1
-http://tv.cloudcdn.me:80/live.ts?channelId=133062&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=133062&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,ASTRO ARENA BOLA 2
-http://tv.cloudcdn.me:80/live.ts?channelId=133063&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=133063&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,ASTRO BADMINTON 1
-http://tv.cloudcdn.me:80/live.ts?channelId=133049&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=133049&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,ASTRO BADMINTON 2
-http://tv.cloudcdn.me:80/live.ts?channelId=133050&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=133050&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,ASTRO CRICKET
-http://tv.cloudcdn.me:80/live.ts?channelId=128494&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=128494&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,ASTRO FOOTBALL
-http://tv.cloudcdn.me:80/live.ts?channelId=93742&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=93742&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,ASTRO GLOBAL TREKKER
-http://tv.cloudcdn.me:80/live.ts?channelId=133053&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=133053&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,ASTRO GOLF
-http://tv.cloudcdn.me:80/live.ts?channelId=133089&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=133089&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,ASTRO GRANDSTAND
-http://tv.cloudcdn.me:80/live.ts?channelId=93741&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=93741&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,ASTRO PREMIER LEAGUE 1
-http://tv.cloudcdn.me:80/live.ts?channelId=93739&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=93739&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,ASTRO PREMIER LEAGUE 2
-http://tv.cloudcdn.me:80/live.ts?channelId=93740&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=93740&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,ASTRO QJ
-http://tv.cloudcdn.me:80/live.ts?channelId=133055&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=133055&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,ASTRO SPORTS PLUS
-http://tv.cloudcdn.me:80/live.ts?channelId=133122&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=133122&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,BEIN SPORTS 1
-http://tv.cloudcdn.me:80/live.ts?channelId=93748&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=93748&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,BEIN SPORTS 2
-http://tv.cloudcdn.me:80/live.ts?channelId=133114&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=133114&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,BEIN SPORTS 3
-http://tv.cloudcdn.me:80/live.ts?channelId=133115&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=133115&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,BEIN SPORTS 4
-http://tv.cloudcdn.me:80/live.ts?channelId=133116&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=133116&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,BEIN SPORTS 5
-http://tv.cloudcdn.me:80/live.ts?channelId=133117&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=133117&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,BEIN SPORTS EN 1
-http://tv.cloudcdn.me:80/live.ts?channelId=102481&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=102481&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,BEIN SPORTS FR 1
-http://tv.cloudcdn.me:80/live.ts?channelId=125089&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=125089&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,BEIN SPORTS FR 2
-http://tv.cloudcdn.me:80/live.ts?channelId=125090&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=125090&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,BEIN SPORTS FR 3
-http://tv.cloudcdn.me:80/live.ts?channelId=125091&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=125091&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,BEIN SPORTS TR 1
-http://tv.cloudcdn.me:80/live.ts?channelId=132179&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=132179&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,BEIN SPORTS TR 2
-http://tv.cloudcdn.me:80/live.ts?channelId=132175&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=132175&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,BEIN SPORTS TR 3
-http://tv.cloudcdn.me:80/live.ts?channelId=132176&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=132176&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,BEIN SPORTS TR 4
-http://tv.cloudcdn.me:80/live.ts?channelId=132177&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=132177&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,DAZN DE 1
-http://tv.cloudcdn.me:80/live.ts?channelId=125424&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=125424&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,DAZN DE 2
-http://tv.cloudcdn.me:80/live.ts?channelId=125425&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=125425&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,DAZN EN 1
-http://tv.cloudcdn.me:80/live.ts?channelId=125435&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=125435&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,DAZN CHAMPIONSHIP
-http://tv.cloudcdn.me:80/live.ts?channelId=132806&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=132806&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,ESPN 1
-http://tv.cloudcdn.me:80/live.ts?channelId=128704&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=128704&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,ESPN 2
-http://tv.cloudcdn.me:80/live.ts?channelId=271&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=271&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,ESPN 3
-http://tv.cloudcdn.me:80/live.ts?channelId=132808&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=132808&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,FS1
-http://tv.cloudcdn.me:80/live.ts?channelId=102480&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=102480&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,FS2
-http://tv.cloudcdn.me:80/live.ts?channelId=132180&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=132180&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,HUB PTEMIER 1
-http://tv.cloudcdn.me:80/live.ts?channelId=128708&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=128708&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,NOW SPORTS 1
-http://tv.cloudcdn.me:80/live.ts?channelId=129128&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=129128&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,NOW SPORTS 2
-http://tv.cloudcdn.me:80/live.ts?channelId=129129&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=129129&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,NOW SPORTS 3
-http://tv.cloudcdn.me:80/live.ts?channelId=129130&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=129130&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,NOW SPORTS 4
-http://tv.cloudcdn.me:80/live.ts?channelId=129131&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=129131&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,NOW SPORTS 5
-http://tv.cloudcdn.me:80/live.ts?channelId=129132&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=129132&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,NOW SPORTS 6
-http://tv.cloudcdn.me:80/live.ts?channelId=129133&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=129133&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,NOW SPORTS 7
-http://tv.cloudcdn.me:80/live.ts?channelId=129134&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=129134&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,NOW SPORTS 4K
-http://tv.cloudcdn.me:80/live.ts?channelId=132134&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=132134&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,NOW SPORTS LEAGUE
-http://tv.cloudcdn.me:80/live.ts?channelId=129140&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=129140&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,NOW SPORTS PREMIER 1
-http://tv.cloudcdn.me:80/live.ts?channelId=129136&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=129136&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,NOW SPORTS PREMIER 2
-http://tv.cloudcdn.me:80/live.ts?channelId=129137&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=129137&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,NOW SPORTS PREMIER 4
-http://tv.cloudcdn.me:80/live.ts?channelId=129138&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=129138&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,NOW SPORTS PREMIER 5
-http://tv.cloudcdn.me:80/live.ts?channelId=129139&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=129139&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,NOW SPORTS PREMIER 6
-http://tv.cloudcdn.me:80/live.ts?channelId=132133&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=132133&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,RACING TV
-http://tv.cloudcdn.me:80/live.ts?channelId=37315&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=37315&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,SKY SPORTS FOOTBALL
-http://tv.cloudcdn.me:80/live.ts?channelId=308&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=308&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,SKY SPORTS MAIN EVENT
-http://tv.cloudcdn.me:80/live.ts?channelId=284&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=284&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,SKY SPORTS NEWS
-http://tv.cloudcdn.me:80/live.ts?channelId=285&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=285&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,SKY SPORTS PREMIER LEAGUE
-http://tv.cloudcdn.me:80/live.ts?channelId=286&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=286&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,SKY SPORTS RACING
-http://tv.cloudcdn.me:80/live.ts?channelId=132131&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=132131&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,SKY SPORTS TENNIS
-http://tv.cloudcdn.me:80/live.ts?channelId=132530&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=132530&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,SONY SPORTS 1
-http://tv.cloudcdn.me:80/live.ts?channelId=289&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=289&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,SONY SPORTS 2
-http://tv.cloudcdn.me:80/live.ts?channelId=290&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=290&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,SONY SPORTS 3
-http://tv.cloudcdn.me:80/live.ts?channelId=291&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=291&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,SONY SPORTS 4
-http://tv.cloudcdn.me:80/live.ts?channelId=105349&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=105349&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,SONY SPORTS 5
-http://tv.cloudcdn.me:80/live.ts?channelId=105350&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=105350&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,SPOTV 1
-http://tv.cloudcdn.me:80/live.ts?channelId=133045&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=133045&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,SPOTV 2
-http://tv.cloudcdn.me:80/live.ts?channelId=133046&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=133046&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,TNT SPORTS 1
-http://tv.cloudcdn.me:80/live.ts?channelId=267&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=267&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,TNT SPORTS 2
-http://tv.cloudcdn.me:80/live.ts?channelId=268&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=268&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,TNT SPORTS 3
-http://tv.cloudcdn.me:80/live.ts?channelId=269&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=269&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,TNT SPORTS 4
-http://tv.cloudcdn.me:80/live.ts?channelId=269&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=269&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,TNT SPORTS 5
-http://tv.cloudcdn.me:80/live.ts?channelId=78867&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=78867&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,TSN 1
-http://tv.cloudcdn.me:80/live.ts?channelId=28961&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=28961&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,TSN 2
-http://tv.cloudcdn.me:80/live.ts?channelId=28962&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=28962&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,TSN 3
-http://tv.cloudcdn.me:80/live.ts?channelId=28963&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=28963&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,TSN 4
-http://tv.cloudcdn.me:80/live.ts?channelId=28964&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=28964&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,TSN 5
-http://tv.cloudcdn.me:80/live.ts?channelId=28965&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=28965&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Mix" ,W-SPORTS
-http://tv.cloudcdn.me:80/live.ts?channelId=133130&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=133130&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Los Angeles" ,KABC
-http://tv.cloudcdn.me:80/live.ts?channelId=126868&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=126868&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Los Angeles" ,KCBS
-http://tv.cloudcdn.me:80/live.ts?channelId=126975&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=126975&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Los Angeles" ,KCAL
-http://tv.cloudcdn.me:80/live.ts?channelId=127128&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=127128&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Los Angeles" ,KTLA
-http://tv.cloudcdn.me:80/live.ts?channelId=126664&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=126664&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Los Angeles" ,KNBC
-http://tv.cloudcdn.me:80/live.ts?channelId=127217&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=127217&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn Los Angeles" ,KTTV
-http://tv.cloudcdn.me:80/live.ts?channelId=132633&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=132633&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn News" ,Accu Weather
-http://tv.cloudcdn.me:80/live.ts?channelId=126650&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=126650&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn News" ,ALJAZEERA
-http://tv.cloudcdn.me:80/live.ts?channelId=133070&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=133070&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn News" ,BBC News
-http://tv.cloudcdn.me:80/live.ts?channelId=133067&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=133067&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn News" ,Black News Channel
-http://tv.cloudcdn.me:80/live.ts?channelId=126917&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=126917&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn News" ,Bloomberg TV
-http://tv.cloudcdn.me:80/live.ts?channelId=46797&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=46797&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn News" ,CBC NEWS
-http://tv.cloudcdn.me:80/live.ts?channelId=46813&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=46813&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn News" ,CCTV4
-http://tv.cloudcdn.me:80/live.ts?channelId=133078&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=133078&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn News" ,CGTN
-http://tv.cloudcdn.me:80/live.ts?channelId=133864&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=133864&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn News" ,CGTN DOCUMENTARY
-http://tv.cloudcdn.me:80/live.ts?channelId=127317&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=127317&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn News" ,CNA
-http://tv.cloudcdn.me:80/live.ts?channelId=133040&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=133040&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn News" ,CNBC
-http://tv.cloudcdn.me:80/live.ts?channelId=46798&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=46798&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn News" ,CNBC ASIA
-http://tv.cloudcdn.me:80/live.ts?channelId=133038&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=133038&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn News" ,CNN
-http://tv.cloudcdn.me:80/live.ts?channelId=27942&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=27942&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn News" ,CNN INTL
-http://tv.cloudcdn.me:80/live.ts?channelId=27942&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=27942&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn News" ,CP24
-http://tv.cloudcdn.me:80/live.ts?channelId=46836&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=46836&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn News" ,DW English
-http://tv.cloudcdn.me:80/live.ts?channelId=72951&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=72951&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn News" ,EURONEWS
-http://tv.cloudcdn.me:80/live.ts?channelId=91008&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=91008&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn News" ,Fox Business Network
-http://tv.cloudcdn.me:80/live.ts?channelId=127049&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=127049&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn News" ,Fox News Channel
-http://tv.cloudcdn.me:80/live.ts?channelId=127093&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=127093&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn News" ,FOX Weather
-http://tv.cloudcdn.me:80/live.ts?channelId=127116&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=127116&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn News" ,FRANCE 24
-http://tv.cloudcdn.me:80/live.ts?channelId=133039&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=133039&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn News" ,MSNBC
-http://tv.cloudcdn.me:80/live.ts?channelId=127129&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=127129&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn News" ,RT News
-http://tv.cloudcdn.me:80/live.ts?channelId=36131&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=36131&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn News" ,SKY NEWS
-http://tv.cloudcdn.me:80/live.ts?channelId=4240&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=4240&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn News" ,The Weather Channel
-http://tv.cloudcdn.me:80/live.ts?channelId=127301&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=127301&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn News" ,TRT WORLD
-http://tv.cloudcdn.me:80/live.ts?channelId=4240&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=4240&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn News" ,TVG Network
-http://tv.cloudcdn.me:80/live.ts?channelId=126192&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
+http://tv.cloudcdn.me:80/live.ts?channelId=126192&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="😎cloudcdn News" ,Weather Nation
-http://tv.cloudcdn.me:80/live.ts?channelId=127363&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6
-#EXTINF:-1 group-title="📺fit NEWS" ,KABC
-http://flordecota.fit:80/042539835803296/NjznEfPN17/213872
-#EXTINF:-1 group-title="📺fit NEWS" ,KCAL
-http://flordecota.fit:80/042539835803296/NjznEfPN17/213994
-#EXTINF:-1 group-title="📺fit NEWS" ,CBSN LAX
-http://flordecota.fit:80/042539835803296/NjznEfPN17/1032473
-#EXTINF:-1 group-title="📺fit NEWS" ,KCBS
-http://flordecota.fit:80/042539835803296/NjznEfPN17/213933
-#EXTINF:-1 group-title="📺fit NEWS" ,KTLA
-http://flordecota.fit:80/042539835803296/NjznEfPN17/30435
-#EXTINF:-1 group-title="📺fit NEWS" ,KTLA
-http://flordecota.fit:80/042539835803296/NjznEfPN17/1321712
-#EXTINF:-1 group-title="📺fit NEWS" ,KNBC
-http://flordecota.fit:80/042539835803296/NjznEfPN17/1063022
-#EXTINF:-1 group-title="📺fit NEWS" ,KNBC
-http://flordecota.fit:80/042539835803296/NjznEfPN17/1063014
-#EXTINF:-1 group-title="📺fit NEWS" ,KNBC
-http://flordecota.fit:80/042539835803296/NjznEfPN17/214133
-#EXTINF:-1 group-title="📺fit NEWS" ,KTTV
-http://flordecota.fit:80/042539835803296/NjznEfPN17/214418
-#EXTINF:-1 group-title="📺fit NEWS" ,SPECTRUM NEWS 1 LOS ANGELES
-http://flordecota.fit:80/042539835803296/NjznEfPN17/1284290
-#EXTINF:-1 group-title="📺fit NEWS" ,ABC NEWS LIVE
-http://flordecota.fit:80/042539835803296/NjznEfPN17/248840
-#EXTINF:-1 group-title="📺fit NEWS" ,ACCU WEATHER
-http://flordecota.fit:80/042539835803296/NjznEfPN17/71503
-#EXTINF:-1 group-title="📺fit NEWS" ,ALJAZEERA
-http://flordecota.fit:80/042539835803296/NjznEfPN17/243953
-#EXTINF:-1 group-title="📺fit NEWS" ,ALJAZEERA
-http://flordecota.fit:80/042539835803296/NjznEfPN17/55783
-#EXTINF:-1 group-title="📺fit NEWS" ,BBC NEWS
-http://flordecota.fit:80/042539835803296/NjznEfPN17/21334
-#EXTINF:-1 group-title="📺fit NEWS" ,BBC NEWS
-http://flordecota.fit:80/042539835803296/NjznEfPN17/1382478
-#EXTINF:-1 group-title="📺fit NEWS" ,Bloomberg TV
-http://flordecota.fit:80/042539835803296/NjznEfPN17/17698
-#EXTINF:-1 group-title="📺fit NEWS" ,Bloomberg TV
-http://flordecota.fit:80/042539835803296/NjznEfPN17/108866
-#EXTINF:-1 group-title="📺fit NEWS" ,CBC NEWS
-http://flordecota.fit:80/042539835803296/NjznEfPN17/42967
-#EXTINF:-1 group-title="📺fit NEWS" ,CBC NEWS
-http://flordecota.fit:80/042539835803296/NjznEfPN17/30521
-#EXTINF:-1 group-title="📺fit NEWS" ,CBS NEWS 24/7
-http://kytv.xyz:80/live/brendan1/brendan1/517979.ts
-#EXTINF:-1 group-title="📺fit NEWS" ,CGTN
-http://flordecota.fit/042539835803296/NjznEfPN17/1027974
-#EXTINF:-1 group-title="📺fit NEWS" ,CGTN
-http://flordecota.fit/042539835803296/NjznEfPN17/1027922
-#EXTINF:-1 group-title="📺fit NEWS" ,CGTN DOCUMENTARY
-http://flordecota.fit/042539835803296/NjznEfPN17/110189
-#EXTINF:-1 group-title="📺fit NEWS" ,CNN
-http://flordecota.fit:80/042539835803296/NjznEfPN17/76564
-#EXTINF:-1 group-title="📺fit NEWS" ,CNN
-http://flordecota.fit:80/042539835803296/NjznEfPN17/71493
-#EXTINF:-1 group-title="📺fit NEWS" ,CNN INTL
-http://flordecota.fit:80/042539835803296/NjznEfPN17/108844
-#EXTINF:-1 group-title="📺fit NEWS" ,CNN INTL
-http://flordecota.fit:80/042539835803296/NjznEfPN17/110192
-#EXTINF:-1 group-title="📺fit NEWS" ,CNBC
-http://flordecota.fit:80/042539835803296/NjznEfPN17/71485
-#EXTINF:-1 group-title="📺fit NEWS" ,CNBC
-http://flordecota.fit:80/042539835803296/NjznEfPN17/30506
-#EXTINF:-1 group-title="📺fit NEWS" ,CP24
-http://flordecota.fit:80/042539835803296/NjznEfPN17/30497
-#EXTINF:-1 group-title="📺fit NEWS" ,CP24
-http://flordecota.fit:80/042539835803296/NjznEfPN17/796341
-#EXTINF:-1 group-title="📺fit NEWS" ,FOX BUSINESS
-http://flordecota.fit:80/042539835803296/NjznEfPN17/796341
-#EXTINF:-1 group-title="📺fit NEWS" ,FOX BUSINESS
-http://flordecota.fit:80/042539835803296/NjznEfPN17/110223
-#EXTINF:-1 group-title="📺fit NEWS" ,FOX NEWS
-http://flordecota.fit:80/042539835803296/NjznEfPN17/71487
-#EXTINF:-1 group-title="📺fit NEWS" ,FOX NEWS
-http://flordecota.fit:80/042539835803296/NjznEfPN17/1084575
-#EXTINF:-1 group-title="📺fit NEWS" ,FOX NEWS LIVE NOW
-http://flordecota.fit:80/042539835803296/NjznEfPN17/957038
-#EXTINF:-1 group-title="📺fit NEWS" ,FOX WEATHER
-http://flordecota.fit:80/042539835803296/NjznEfPN17/521134
-#EXTINF:-1 group-title="📺fit NEWS" ,MSNBC
-http://flordecota.fit:80/042539835803296/NjznEfPN17/1383250
-#EXTINF:-1 group-title="📺fit NEWS" ,MSNBC
-http://flordecota.fit:80/042539835803296/NjznEfPN17/71491
-#EXTINF:-1 group-title="📺fit NEWS" ,NEWSNATION
-http://flordecota.fit/042539835803296/NjznEfPN17/332166
-#EXTINF:-1 group-title="📺fit NEWS" ,NEWSMAX
-http://flordecota.fit/042539835803296/NjznEfPN17/169717
-#EXTINF:-1 group-title="📺fit NEWS" ,RT NEWS
-http://flordecota.fit/042539835803296/NjznEfPN17/773812
-#EXTINF:-1 group-title="📺fit NEWS" ,RTE NEWS
-http://flordecota.fit/042539835803296/NjznEfPN17/17392
-#EXTINF:-1 group-title="📺fit NEWS" ,SKY NEWS
-http://flordecota.fit/042539835803296/NjznEfPN17/980439
-#EXTINF:-1 group-title="📺fit NEWS" ,SKY NEWS
-http://flordecota.fit/042539835803296/NjznEfPN17/41680
-#EXTINF:-1 group-title="📺fit NEWS" ,TRT WORLD
-http://flordecota.fit/042539835803296/NjznEfPN17/1057185
-#EXTINF:-1 group-title="📺fit NEWS" ,TRT WORLD
-http://flordecota.fit/042539835803296/NjznEfPN17/1057185
-#EXTINF:-1 group-title="📺fit NEWS" ,THE WEATHER CHANNEL
-http://flordecota.fit/042539835803296/NjznEfPN17/71504
-#EXTINF:-1 group-title="📺fit NEWS" ,TVG
-http://flordecota.fit/042539835803296/NjznEfPN17/71978
+http://tv.cloudcdn.me:80/live.ts?channelId=127363&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 #EXTINF:-1 group-title="💓💓primex LOS ANGELES" ,KABC
 https://primexclusive.day:443/1444576/5450985/24250
 #EXTINF:-1 group-title="💓💓primex LOS ANGELES" ,KCAL
@@ -1634,543 +977,499 @@ http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/54971
 #EXTINF:-1 group-title="host NEWS" ,TVG2
 http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/54972
 #EXTINF:-1 group-title="☕vca LOS ANGELES" ,ABC 7 KABC
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/213872.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/213872.ts
 #EXTINF:-1 group-title="☕vca LOS ANGELES" ,CBS 2 KCBS
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/213933.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/213933.ts
 #EXTINF:-1 group-title="☕vca LOS ANGELES" ,CBS 9 KCAL
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/213994.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/213994.ts
 #EXTINF:-1 group-title="☕vca LOS ANGELES" ,CBSN LOS ANGELES
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1032473.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1032473.ts
 #EXTINF:-1 group-title="☕vca LOS ANGELES" ,FOX 11 KTTV
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/214418.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/214418.ts
 #EXTINF:-1 group-title="☕vca LOS ANGELES" ,KTLA 5
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1321712.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1321712.ts
 #EXTINF:-1 group-title="☕vca LOS ANGELES" ,KTLA HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/30435.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/30435.ts
 #EXTINF:-1 group-title="☕vca LOS ANGELES" ,SPECTRUM NEWS 1 SO CAL HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284290.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284290.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,7 NEWS BOSTON (WHDH) HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/910812.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/910812.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,ABC 13 HOUSTON HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71638.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/71638.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,ABC NEWS HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/248840.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/248840.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,ACCU WEATHER UHD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71503.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/71503.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,AL JAZEERA HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/243953.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/243953.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,BBC WORLD NEWS UHD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71484.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/71484.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,BBC NEWS FHD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1382478.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1382478.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,BEK SPORTS NEWS HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1032478.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1032478.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,BLAZE TV HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1088233.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1088233.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,BLOOMBERG+ UHD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/271345.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/271345.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,BLOOMBERG TV+ FHD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/792246.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/792246.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,BLOOMBERG HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71498.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/71498.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,C-SPAN HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71506.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/71506.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,C-SPAN 2 HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71507.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/71507.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,C-SPAN 3 HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1298269.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1298269.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,CBSN BAY AREA HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1032468.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1032468.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,CBSN BOSTON HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1032469.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1032469.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,CBSN CHICAGO HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1032470.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1032470.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,CBSN DALLAS HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1032471.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1032471.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,CBSN DENVER HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1032472.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1032472.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,CBSN MINNESOTA HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1032474.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1032474.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,CBSN NEW YORK HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1032475.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1032475.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,CBSN PHILADELPHIA HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1032476.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1032476.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,CBSN PITTSBURGH HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1032477.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1032477.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,CBS NEWS BOSTON HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/364778.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/364778.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,CBS NEWS DETROIT FHD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/364781.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/364781.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,CBS 11 HOUSTON HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71672.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/71672.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,CHEDDAR BUSINESS FHD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71499.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/71499.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,CHICAGO NEWS HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1063018.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1063018.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,CNBC HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71485.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/71485.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,CNBC WORLD HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71492.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/71492.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,CNN UHD+
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/76564.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/76564.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,CNN UHD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71493.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/71493.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,CNN HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/72329.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/72329.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,CNN INTERNATIONAL HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71486.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/71486.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,DEFIANCE HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/277136.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/277136.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,ESTRELLA NEWS FHD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/792250.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/792250.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,FOX 26 HOUSTON HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71620.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/71620.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,FOX BUSINESS NETWORK HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71494.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/71494.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,FOX NEWS LIVE NOW HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/957038.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/957038.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,FOX NEWS CHANNEL HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71487.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/71487.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,FOX NEWS CHANNEL [BK] HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1084575.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1084575.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,FOX WEATHER HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/521134.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/521134.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,FREE SPEECH HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/657920.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/657920.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,HLN HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71367.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/71367.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,I24 NEWS HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/906943.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/906943.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,INFOWARS HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1086616.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1086616.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,KTLA 5 LOS ANGELES HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1321712.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1321712.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,MS NOW HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71491.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/71491.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,MS NOW HD [BK]
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1383250.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1383250.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,NBC NEWS NOW UHD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/232800.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/232800.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,NBC 2 HOUSTON TX HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71585.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/71585.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,NBC CHICAGO NEWS HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1063020.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1063020.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,NBC DATELINE HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1281001.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1281001.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,NBC LOS ANGELES NEWS HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1063022.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1063022.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,NBC LOS ANGLES NEWS HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1063014.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1063014.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,NBC PHILADELPHIA NEWS HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1063024.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1063024.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,NBC PHILEDELPHIA NEWS HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1063015.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1063015.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,NBC WASHINGTON DC NEWS HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1063025.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1063025.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,NBC LX HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/275009.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/275009.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,NE CABLE NEWS HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71501.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/71501.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,NEWS 12 LONG ISLAND UHD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/181244.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/181244.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,NEWS 12 HUDSON VALLEY FHD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1301743.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1301743.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,NEWS 12 BROOKLYN HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/267018.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/267018.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,NEWS 12 CONNECTICUT HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/276944.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/276944.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,NEWS 12 THE BRONX HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/332937.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/332937.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,NEWS 12 WESTCHESTER HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/181243.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/181243.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,NEWS 9 SAN DIEGO (KUSI) HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1345058.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1345058.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,NEWS 25 BOSTON HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/214461.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/214461.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,NEWS 69 PHILADELPHIA (WFMZ) SD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/767859.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/767859.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,NEW JERSEY NEWS 12 HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1011739.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1011739.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,NEWSMAX TV HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/169717.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/169717.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,NEWSNATION HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/332166.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/332166.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,ONE AMERICA NEWS NETWORK HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71483.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/71483.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,PIX11 (WPIX) NEW YORK HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/984840.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/984840.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,REAL AMERICA'S VOICE FHD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1282170.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1282170.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,RT NEWS AMERICA HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/773812.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/773812.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,SCRIPPS NEWS FHD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/792253.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/792253.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,SPECTRUM NEWS 13 HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/974332.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/974332.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,SPECTRUM NEWS NY1 HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1200218.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1200218.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,THE FIRST TV FHD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1403615.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1403615.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,THE WEATHER CHANNEL HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71504.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/71504.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,THE SPOT 66 (WXPX) TAMPA HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1379606.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1379606.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,TYT NETWORK HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1032479.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1032479.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,UNIVISION 45 HOUSTON TX HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/271349.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/271349.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,VEGAS34 (KMCC) LAS VEGAS HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1408604.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1408604.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,WEATHER NATION HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/71489.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/71489.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,WGN 9 CHICAGO HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/330207.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/330207.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,WSVN7 MIAMI HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1172727.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1172727.ts
 #EXTINF:-1 group-title="☕vca NEWS" ,WPIX 11 New York HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/984812.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/984812.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284260.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284260.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM XCAST HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284319.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284319.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM XCAST 2 HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284318.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284318.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM XCAST 3 HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284320.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284320.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM DEPORTES LA HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284261.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284261.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM LOCAL 77 HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284262.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284262.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS - (NEW YORK) ROCHESTER HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284266.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284266.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS - ALBANY CAPITAL REGION HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284267.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284267.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS - AUSTIN HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284268.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284268.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS - HUDSON VALLEY HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284269.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284269.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS - NY1 HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284270.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284270.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 ALBANY HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284291.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284291.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 BUFFALO HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284292.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284292.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 CAROLINAS MOUNTAIN HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284293.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284293.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 CHARLOTTE HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284272.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284272.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 CHARLOTTE HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284294.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284294.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 CINCINNATI HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284283.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284283.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 CLEVELAND/AKRON HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284284.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284284.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 COASTAL HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284273.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284273.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 COLUMBUS HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284285.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284285.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 COVINGTON HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284277.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284277.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 DALLAS HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284276.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284276.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 DALLAS HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284295.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284295.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 DALLAS -FT WORTH HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284286.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284286.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 DAYTON HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284287.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284287.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 EL PASO HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284296.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284296.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 EL PASO TEXAS HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284288.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284288.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 EVANSVILLE HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284278.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284278.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 HUDSON VALLEY HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284297.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284297.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 KANSAS CITY HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284289.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284289.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 KANSAS CITY HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284298.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284298.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 LEXINGTON HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284279.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284279.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 LOUISVILLE HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284280.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284280.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 MILWAUKEE HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284265.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284265.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 MOUNTAIN HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284274.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284274.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 OHIO HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284299.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284299.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 PITTSFIELD HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284281.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284281.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 PITTSFIELD HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284300.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284300.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 RALEIGH HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284275.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284275.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 RALEIGH HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284301.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284301.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 ROTX HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284302.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284302.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 SAN ANTONIO HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284271.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284271.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 SO CAL HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284290.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284290.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 SPRINGFIELD HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284282.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284282.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 SPRINGFIELD HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284303.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284303.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 WILMINGTON HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284304.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284304.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 1 WISCONSIN HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284305.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284305.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS 9 BAY HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1370142.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1370142.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS AUSTIN HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284306.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284306.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS MAINE HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284307.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284307.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS MO ST LOUIS HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284308.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284308.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS SAN ANTONIO HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284309.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284309.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NEWS ST LOUIS HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284310.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284310.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM NOTICIAS NY1 HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284311.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284311.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM RADAR HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284312.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284312.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM SPORTS 1 HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284313.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284313.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM SPORTS 2 HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284314.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284314.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM SPORTSNET LA HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284315.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284315.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM SURF CHANNEL HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284316.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284316.ts
 #EXTINF:-1 group-title="☕vca SPECTRUM NETWORK" ,SPECTRUM TRAFFIC ALBANY HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1284317.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1284317.ts
 #EXTINF:-1 group-title="☕vca HK" ,无线新闻
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/616461.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/616461.ts
 #EXTINF:-1 group-title="☕vca HK" ,明珠台
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052638.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1052638.ts
 #EXTINF:-1 group-title="☕vca HK" ,TVB娱乐新闻台
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052635.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1052635.ts
 #EXTINF:-1 group-title="☕vca HK" ,千禧经典台
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052632.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1052632.ts
 #EXTINF:-1 group-title="☕vca HK" ,凤凰中文
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052575.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1052575.ts
 #EXTINF:-1 group-title="☕vca HK" ,凤凰资讯
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269823.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269823.ts
 #EXTINF:-1 group-title="☕vca HK" ,凤凰美洲台
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269828.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269828.ts
 #EXTINF:-1 group-title="☕vca HK" ,凤凰美洲台
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269822.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269822.ts
 #EXTINF:-1 group-title="☕vca HK" ,天映频道
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052448.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1052448.ts
 #EXTINF:-1 group-title="☕vca HK" ,TVB1
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269834.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269834.ts
 #EXTINF:-1 group-title="☕vca HK" ,TVBJ1
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269835.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269835.ts
 #EXTINF:-1 group-title="☕vca HK" ,TVBe
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269832.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269832.ts
 #EXTINF:-1 group-title="☕vca HK" ,TVB DRAMA
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269830.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269830.ts
 #EXTINF:-1 group-title="☕vca HK" ,NOW HK PREMIER SPORTS 1 FHD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/748430.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/748430.ts
 #EXTINF:-1 group-title="☕vca HK" ,NOW HK PREMIER SPORTS 2 FHD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/748431.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/748431.ts
 #EXTINF:-1 group-title="☕vca HK" ,NOW HK PREMIER SPORTS 3 FHD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/748432.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/748432.ts
 #EXTINF:-1 group-title="☕vca HK" ,NOW HK PREMIER SPORTS 4 FHD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/748433.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/748433.ts
 #EXTINF:-1 group-title="☕vca HK" ,NOW HK PREMIER SPORTS 5 FHD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/748434.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/748434.ts
 #EXTINF:-1 group-title="☕vca HK" ,NOW HK PREMIER SPORTS 6 FHD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/748435.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/748435.ts
 #EXTINF:-1 group-title="☕vca HK" ,NOW HK PREMIER SPORTS 7 FHD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/748436.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/748436.ts
 #EXTINF:-1 group-title="☕vca HK" ,NOW HK PREMIER SPORTS 8 FHD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/748437.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/748437.ts
 #EXTINF:-1 group-title="☕vca CHINA" ,CCTV 4
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/957712.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/957712.ts
 #EXTINF:-1 group-title="☕vca CHINA" ,CCTV 4 美洲
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269826.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269826.ts
 #EXTINF:-1 group-title="☕vca CHINA" ,CCTV-OPERA HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269824.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269824.ts
 #EXTINF:-1 group-title="☕vca CHINA" ,CCTV-ENTERTAINMENT HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269825.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269825.ts
 #EXTINF:-1 group-title="☕vca CHINA" ,CGTN-ESPANOL
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269816.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269816.ts
 #EXTINF:-1 group-title="☕vca CHINA" ,CGTN HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269817.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269817.ts
 #EXTINF:-1 group-title="☕vca CHINA" ,BABYTV MANDARIN HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269827.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269827.ts
 #EXTINF:-1 group-title="☕vca CHINA" ,CHINA MOVIE CHANNEL
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269813.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269813.ts
 #EXTINF:-1 group-title="☕vca CHINA" ,GUANGDONG SOUTHERN TV SD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269819.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269819.ts
 #EXTINF:-1 group-title="☕vca CHINA" ,浙江国际
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269818.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269818.ts
 #EXTINF:-1 group-title="☕vca CHINA" ,江苏國際
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269807.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269807.ts
 #EXTINF:-1 group-title="☕vca CHINA" ,北京國際
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269814.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269814.ts
 #EXTINF:-1 group-title="☕vca CHINA" ,東方國際
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269815.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269815.ts
 #EXTINF:-1 group-title="☕vca CHINA" ,湖南國際
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269812.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269812.ts
 #EXTINF:-1 group-title="☕vca CHINA" ,安徽國際
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269810.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269810.ts
 #EXTINF:-1 group-title="☕vca CHINA" ,长城精品频道
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269821.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269821.ts
 #EXTINF:-1 group-title="☕vca CHINA" ,华厦电视台
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269808.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269808.ts
 #EXTINF:-1 group-title="☕vca CHINA" ,海峡卫视
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269806.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269806.ts
 #EXTINF:-1 group-title="☕vca CHINA" ,深圳国际
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269811.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269811.ts
 #EXTINF:-1 group-title="☕vca TAIWAN" ,东森美洲
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269923.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269923.ts
 #EXTINF:-1 group-title="☕vca TAIWAN" ,东森卫视
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269926.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269926.ts
 #EXTINF:-1 group-title="☕vca TAIWAN" ,东森财经
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269924.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269924.ts
 #EXTINF:-1 group-title="☕vca TAIWAN" ,东森戲劇
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269925.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269925.ts
 #EXTINF:-1 group-title="☕vca TAIWAN" ,东森中國
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269927.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269927.ts
 #EXTINF:-1 group-title="☕vca TAIWAN" ,台視新闻
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269922.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269922.ts
 #EXTINF:-1 group-title="☕vca TAIWAN" ,台視綜合
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269928.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269928.ts
 #EXTINF:-1 group-title="☕vca TAIWAN" ,华视美洲
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269929.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269929.ts
 #EXTINF:-1 group-title="☕vca TAIWAN" ,美國城市衛視ICITI
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269919.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269919.ts
 #EXTINF:-1 group-title="☕vca TAIWAN" ,SKYLINK TELEVISION HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269921.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269921.ts
 #EXTINF:-1 group-title="☕vca TAIWAN" ,SKYLINK TELEVISION 2 HD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269920.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269920.ts
 #EXTINF:-1 group-title="☕vca TAIWAN" ,TVBS ASIA
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269833.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269833.ts
 #EXTINF:-1 group-title="☕vca TAIWAN" ,TVBS ASIA
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269918.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269918.ts
 #EXTINF:-1 group-title="☕vca TAIWAN" ,TVBS ASIA
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052643.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1052643.ts
 #EXTINF:-1 group-title="☕vca TAIWAN" ,YOYO TV
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/269917.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/269917.ts
 #EXTINF:-1 group-title="☕vca ASIA" ,Astro欢喜台
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052397.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1052397.ts
 #EXTINF:-1 group-title="☕vca ASIA" ,ALJAZEERA
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052534.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1052534.ts
 #EXTINF:-1 group-title="☕vca ASIA" ,BBC WORLD NEWS
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/543290.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/543290.ts
 #EXTINF:-1 group-title="☕vca ASIA" ,BLOOMBERG
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/543286.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/543286.ts
 #EXTINF:-1 group-title="☕vca ASIA" ,CHANNEL 5 SG
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/986278.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/986278.ts
 #EXTINF:-1 group-title="☕vca ASIA" ,CHANNEL 8 SG
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/986282.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/986282.ts
 #EXTINF:-1 group-title="☕vca ASIA" ,CHANNEL U SG
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/986286.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/986286.ts
 #EXTINF:-1 group-title="☕vca ASIA" ,CNA
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052455.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1052455.ts
 #EXTINF:-1 group-title="☕vca ASIA" ,CNBC ASIA
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052459.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1052459.ts
 #EXTINF:-1 group-title="☕vca ASIA" ,CNN
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052462.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1052462.ts
 #EXTINF:-1 group-title="☕vca ASIA" ,DW
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052485.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1052485.ts
 #EXTINF:-1 group-title="☕vca ASIA" ,FRANCE 24
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052494.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1052494.ts
 #EXTINF:-1 group-title="☕vca ASIA" ,KBS WORLD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/543274.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/543274.ts
 #EXTINF:-1 group-title="☕vca ASIA" ,NHK WORLD
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1003472.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1003472.ts
 #EXTINF:-1 group-title="☕vca ASIA" ,NHK WORLD PREMIUM
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1003470.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1003470.ts
 #EXTINF:-1 group-title="☕vca ASIA" ,SKY NEWS
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052585.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1052585.ts
 #EXTINF:-1 group-title="☕vca ASIA" ,BEIN SPOTYS 1
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052432.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1052432.ts
 #EXTINF:-1 group-title="☕vca ASIA" ,BEIN SPOTYS 2
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052426.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1052426.ts
 #EXTINF:-1 group-title="☕vca ASIA" ,BEIN SPOTYS 3
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052430.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1052430.ts
 #EXTINF:-1 group-title="☕vca ASIA" ,ASTRO PREMIER LEAGUE
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/955661.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/955661.ts
 #EXTINF:-1 group-title="☕vca ASIA" ,ASTRO PREMIER LEAGUE 2
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/955663.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/955663.ts
 #EXTINF:-1 group-title="☕vca ASIA" ,ASTRO PREMIER LEAGUE 4
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/955665.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/955665.ts
 #EXTINF:-1 group-title="☕vca ASIA" ,ASTRO ARENA
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052376.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1052376.ts
 #EXTINF:-1 group-title="☕vca ASIA" ,ASTRO ARENA 2
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1052374.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1052374.ts
 #EXTINF:-1 group-title="☕vca ASIA" ,ASTRO CRICKET
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1274760.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1274760.ts
 #EXTINF:-1 group-title="☕vca ASIA" ,A-SPORTS
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1292018.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1292018.ts
 #EXTINF:-1 group-title="☕vca ASIA" ,FOX SPORTS 501
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1274758.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1274758.ts
 #EXTINF:-1 group-title="☕vca ASIA" ,NBA TV
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1380370.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1380370.ts
 #EXTINF:-1 group-title="☕vca ASIA" ,ONE SPORTS+
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/543261.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/543261.ts
 #EXTINF:-1 group-title="☕vca ASIA" ,ONE SPORTS
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/543262.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/543262.ts
 #EXTINF:-1 group-title="☕vca ASIA" ,PTV SPORTS
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1274771.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1274771.ts
 #EXTINF:-1 group-title="☕vca ASIA" ,SKY SPORTS CRICKET
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1274763.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1274763.ts
 #EXTINF:-1 group-title="☕vca ASIA" ,SUPERSPORT CRICKET
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/1274762.ts
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/1274762.ts
 #EXTINF:-1 group-title="☕vca ASIA" ,TEN SPORTS
-http://vca.easy747.com/live/9F54C43547F0/28EB3B5ABFD4/129201.ts
-#EXTINF:-1 group-title="1tv41 LOS ANGELES" ,KABC
-http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/324431
-#EXTINF:-1 group-title="1tv41 LOS ANGELES" ,KCAL
-http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/120654
-#EXTINF:-1 group-title="1tv41 LOS ANGELES" ,KCBS
-http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/324432
-#EXTINF:-1 group-title="1tv41 LOS ANGELES" ,KNBC
-http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/324434
-#EXTINF:-1 group-title="1tv41 LOS ANGELES" ,KTLA
-http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/120889
-#EXTINF:-1 group-title="1tv41 LOS ANGELES" ,KTTV
-http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/324433
-#EXTINF:-1 group-title="1tv41 NEWS" ,BBC WORLD NEWS
-http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/305067
-#EXTINF:-1 group-title="1tv41 NEWS" ,BLOOMBERG
-http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/272900
-#EXTINF:-1 group-title="1tv41 NEWS" ,CBS NEWS 24/7
-http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/21259
-#EXTINF:-1 group-title="1tv41 NEWS" ,CNN
-http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/1817
-#EXTINF:-1 group-title="1tv41 NEWS" ,CNN INTL
-http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/57398
-#EXTINF:-1 group-title="1tv41 NEWS" ,CNBC
-http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/9815
-#EXTINF:-1 group-title="1tv41 NEWS" ,CP24
-http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/57401
-#EXTINF:-1 group-title="1tv41 NEWS" ,DW NEWS
-http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/266586
-#EXTINF:-1 group-title="1tv41 NEWS" ,FOX BUSINESS
-http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/17639
-#EXTINF:-1 group-title="1tv41 NEWS" ,FOX NEWS
-http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/1818
-#EXTINF:-1 group-title="1tv41 NEWS" ,FRANCE 24
-http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/266584
-#EXTINF:-1 group-title="1tv41 NEWS" ,MSNBC
-http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/21376
-#EXTINF:-1 group-title="1tv41 NEWS" ,RTE NEWS
-http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/79108
-#EXTINF:-1 group-title="1tv41 NEWS" ,SKY NEWS
-http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/53757
-#EXTINF:-1 group-title="1tv41 NEWS" ,FANDUEL TV RACING
-http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/10259
-#EXTINF:-1 group-title="1tv41 NEWS" ,THE WEATHER CHANNEL
-http://1tv41.icu:8080/darriusthomas115@gmail.com/darriusthomas115@2025/18926
+http://vca.easy747.com/live/Papis0605/4ZVG7R5/129201.ts
 #EXTINF:-1 group-title="tv-213424 - CN" ,Anhui TV (China)
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/219143
 #EXTINF:-1 group-title="tv-213424 - CN" ,BabyTV Mandarin
