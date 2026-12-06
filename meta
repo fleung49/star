@@ -1,14 +1,11 @@
 HK,#genre#
-HK| FAIRCHILD EAST,http://mag.trexlive.me:80/4cafe94867/48a12d348c/90350
-HK| FAIRCHILD WEST,http://mag.trexlive.me:80/4cafe94867/48a12d348c/90351
-HK| FAIRCHILD 2 HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/90352
+HK| 无线新闻,http://mag.trexlive.me:80/4cafe94867/48a12d348c/153399
 HK| TVBJ,http://mag.trexlive.me:80/4cafe94867/48a12d348c/153395
 HK| TVB1,http://mag.trexlive.me:80/4cafe94867/48a12d348c/153396
-HK| TVB ASIA,http://mag.trexlive.me:80/4cafe94867/48a12d348c/153397
 HK| TVB DRAMA,http://mag.trexlive.me:80/4cafe94867/48a12d348c/153400
-HK| 无线新闻,http://mag.trexlive.me:80/4cafe94867/48a12d348c/153399
 HK| TVBE,http://mag.trexlive.me:80/4cafe94867/48a12d348c/153398
 HK| TVB1,http://mag.trexlive.me:80/4cafe94867/48a12d348c/153401
+HK| TVBS ASIA,http://mag.trexlive.me:80/4cafe94867/48a12d348c/153397
 HK| TVBS ASIA,http://mag.trexlive.me:80/4cafe94867/48a12d348c/153507
 HK| 凤凰资讯,http://mag.trexlive.me:80/4cafe94867/48a12d348c/114695
 HK| 凤凰资讯,http://mag.trexlive.me:80/4cafe94867/48a12d348c/156407
@@ -30,28 +27,30 @@ HK| NOW HK NOW SPORTS 4,http://mag.trexlive.me:80/4cafe94867/48a12d348c/1032476
 HK| NOW HK NOW SPORTS 5,http://mag.trexlive.me:80/4cafe94867/48a12d348c/1032475
 HK| NOW HK NOW SPORTS 6,http://mag.trexlive.me:80/4cafe94867/48a12d348c/1032474
 HK| NOW HK NOW SPORTS 7,http://mag.trexlive.me:80/4cafe94867/48a12d348c/1032473
+HK| FAIRCHILD EAST,http://mag.trexlive.me:80/4cafe94867/48a12d348c/90350
+HK| FAIRCHILD WEST,http://mag.trexlive.me:80/4cafe94867/48a12d348c/90351
+HK| FAIRCHILD 2 HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/90352
 
 CHINA,#genre#
 CHN| CCTV 1,http://mag.trexlive.me:80/4cafe94867/48a12d348c/903369
-CHN| ANTV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/903370
 CHN| CCTV 4美洲,http://mag.trexlive.me:80/4cafe94867/48a12d348c/90226
 CHN| CCTV 4美洲,http://mag.trexlive.me:80/4cafe94867/48a12d348c/156404
 CHN| CCTV ENTERTAINMENT,http://mag.trexlive.me:80/4cafe94867/48a12d348c/156405
 CHN| CCTV OPERA,http://mag.trexlive.me:80/4cafe94867/48a12d348c/156406
-CHN| 安徽国际,http://mag.trexlive.me:80/4cafe94867/48a12d348c/156420
-CHN| 北京国际,http://mag.trexlive.me:80/4cafe94867/48a12d348c/156416
-CHN| CHINA MOVIE CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/156417
-CHN| DOG TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/156421
+CHN| 大湾区卫视,http://mag.trexlive.me:80/4cafe94867/48a12d348c/156411
 CHN| 东方卫视,http://mag.trexlive.me:80/4cafe94867/48a12d348c/156415
 CHN| 海峡卫视,http://mag.trexlive.me:80/4cafe94867/48a12d348c/156424
-CHN| GREAT WALL ELITE,http://mag.trexlive.me:80/4cafe94867/48a12d348c/156409
-CHN| GREAT WALL FRESH,http://mag.trexlive.me:80/4cafe94867/48a12d348c/156410
-CHN| 大湾区卫视,http://mag.trexlive.me:80/4cafe94867/48a12d348c/156411
 CHN| 湖南国际,http://mag.trexlive.me:80/4cafe94867/48a12d348c/156418
 CHN| 江苏国际,http://mag.trexlive.me:80/4cafe94867/48a12d348c/156423
 CHN| 华夏电视,http://mag.trexlive.me:80/4cafe94867/48a12d348c/156422
 CHN| 深圳国际,http://mag.trexlive.me:80/4cafe94867/48a12d348c/156419
 CHN| 浙江国际,http://mag.trexlive.me:80/4cafe94867/48a12d348c/156412
+CHN| 安徽国际,http://mag.trexlive.me:80/4cafe94867/48a12d348c/156420
+CHN| 北京国际,http://mag.trexlive.me:80/4cafe94867/48a12d348c/156416
+CHN| CHINA MOVIE CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/156417
+CHN| DOG TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/156421
+CHN| GREAT WALL ELITE,http://mag.trexlive.me:80/4cafe94867/48a12d348c/156409
+CHN| GREAT WALL FRESH,http://mag.trexlive.me:80/4cafe94867/48a12d348c/156410
 
 TW,#genre#
 TWN| 华视新闻,http://mag.trexlive.me:80/4cafe94867/48a12d348c/156391
@@ -70,653 +69,260 @@ TWN| TVBS NA),http://mag.trexlive.me:80/4cafe94867/48a12d348c/156402
 TWN| 台视新闻,http://mag.trexlive.me:80/4cafe94867/48a12d348c/156398
 TWN| YOYO TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/156403
 
-SG ENTERTAINMENT,#genre#
-SG| BBC WORLD NEWS HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941693
-SG| BLOOMBERG TELEVISION HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941692
-SG| CGTN HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941691
-SG| CNN HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941690
-SG| CNBC HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941689
-SG| CNA HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941688
-SG| DW (DEUTSCH) HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941687
-SG| EURONEWS HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941686
-SG| FOX NEWS CHANNEL HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941685
-SG| SKY NEWS HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941684
-SG| TV5MONDE HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941683
-SG| ABC AUSTRALIA HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941682
-SG| RUSSIA TODAY HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941681
-SG| LIVE+ HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941680
-SG| LIVE 2 HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941679
-SG| LIVE 1 HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941678
-SG| FASHIONTV HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941677
-SG| ANIMAX HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941676
-SG| BABY FIRST TV HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941675
-SG| BOOMERANG HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941674
-SG| CARTOON NETWORK  HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941673
-SG| CBEEBIES HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941672
-SG| NICKELODEON HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941671
-SG| NICK JR HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941670
-SG| LIFETIME HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941669
-SG| BBC LIFESTYLE HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941668
-SG| BBC EARTH HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941667
-SG| CRIME + INVESTIGATION HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941666
-SG| NATIONAL GEOGRAPHIC HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941665
-SG| NAT GEO WILD HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941664
-SG| LOVE NATURE HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941663
-SG| TRAVELXP HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941662
-SG| HISTORY HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941661
-SG| AXN HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941660
-SG| CINEMAX HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941659
-SG| CINEMAWORLD HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941658
-SG| CURIOSITYSTREAM HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941657
-SG| DREAMWORKS CHANNEL HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941656
-SG| MAKEFUL HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941655
-SG| PARAMOUNT NETWORK HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941654
-SG| SMITHSONIAN CHANNEL HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941653
-SG| WARNERTV HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941652
-SG| HUB VVDRAMA HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941651
-SG| HUB E CITY HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941650
-SG| HUB E CITY HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941649
-SG| HBO HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941648
-SG| HBO HITS HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941647
-SG| HBO FAMILY HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941646
-SG| HBO SIGNATURE HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941645
-
-SG ASIAN+,#genre#
-SG| BLUE ANT ENTERTAINMENT HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941643
-SG| PREVIEW CHANNEL HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941642
-SG| CCTV-4 HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941641
-SG| ASIA TRAVEL HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941640
-SG| CCM HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941639
-SG| CTI TV HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941638
-SG| DRAGON TV HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941637
-SG| SEA TODAY INDONESIA HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941636
-SG| GEM HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941635
-SG| HUB VVDRAMA HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941634
-SG| HUB E CITY HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941633
-SG| HUB E CITY HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941632
-SG| KBS WORLD HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941631
-SG| NOW JELLI HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941630
-SG| OH!K HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941629
-SG| ONE HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941628
-SG| PHOENIX INFONEWS CHANNEL HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941627
-SG| PHOENIX CHINESE CHANNEL HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941626
-SG| SCM HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941625
-SG| STAR CHINESE CHANNEL HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941624
-SG| TVN HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941623
-SG| TVBS-NEWS HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941622
-SG| TVBS ASIA HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941621
-SG| TVB XING HE HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941620
-SG| TVB JADE HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941619
-SG| CELESTIAL MOVIES HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941618
-SG| CHANNEL U HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941617
-SG| CHANNEL 8 HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941616
-SG| CHANNEL 5 HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941615
-SG| ARIRANG TV HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941614
-
-SG MALAYSIA,#genre#
-SG| CITRA ENTERTAINMENT HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941612
-SG| NHK WORLD PREMIUM HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941611
-SG| NHK WORLD  JAPAN HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941610
-SG| ASTRO WARNA HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941609
-SG| GEM HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941608
-SG| HITS HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941607
-SG| HITS MOVIES HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941606
-SG| KARISMA HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941605
-SG| KBS WORLD HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941604
-SG| OH!K HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941603
-SG| ONE HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941602
-SG| ONE (MALAY) HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941601
-
-SG INDIA+,#genre#
-SG| ADITHYA TV HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941599
-SG| COLORS TAMIL HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941598
-SG| COLORS  HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941597
-SG| KALAIGNAR TV HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941596
-SG| KTV HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941595
-SG| NDTV 24X7 HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941594
-SG| SONY ENTERTAINMENT HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941593
-SG| SONY MAX HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941592
-SG| SUN TV HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941591
-SG| SUN MUSIC HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941590
-SG| VANNATHIRAI HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941589
-SG| VASANTHAM HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941588
-SG| ZEE THIRAI HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941587
-SG| ZEE TAMIL HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941586
-SG| ZEE TV HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941585
-SG| ZEE CINEMA HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941584
-
-SG FILIPINO,#genre#
-SG| ANC HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941582
-SG| CINEMA ONE GLOBAL HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941581
-SG| GMA PINOY TV HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941580
-SG| GMA LIFE TV HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941579
-SG| HITS HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941578
-SG| HITS MOVIES HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941577
-SG| THE FILIPINO CHANNEL HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941576
-SG| SURIA HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941575
-
-SG SPORTS+,#genre#
-SG| HUB SPORTS 1 HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941573
-SG| HUB SPORTS 2 HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941572
-SG| HUB SPORTS 3 HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941571
-SG| PREMIER SPORTS HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941570
-SG| BEIN SPORTS HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941569
-SG| BEIN SPORTS 2 HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941568
-SG| BEIN SPORTS 3 HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941567
-SG| BEIN SPORTS 4 HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941566
-SG| BEIN SPORTS 5 HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941565
-SG| SPOTV HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941564
-SG| SPOTV2 HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941563
-SG| NBA TV HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/941562
-
-MY,#genre#
-MY| BERNAMA NEWS [H],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571307
-MY| NICKELODEON [H],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571283
-MY| SALAAM HD [H],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571276
-MY| SONY SETMAX APAC [H],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571271
-MY| TVN MOVIES [H],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571261
-MY| TVN [H],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571260
-MY| AURA [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571257
-MY| RANIA [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571256
-MY| DRAMA SANGAT [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571255
-MY| RUGBY PASS TV [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571253
-MY| HITS [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571252
-MY| CNA [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571251
-MY| ZEE TAMIL HD APAC [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571250
-MY| ASTRO CRICKET HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/1036490
-MY| SUPERSPORTS 2 HD [SP],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571248
-MY| SUPERSPORTS 3 HD [SP],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571247
-MY| SUPERSPORTS 4 HD [SP],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571246
-MY| SUPERSPORTS 1 HD [SP],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571245
-MY| CRICKET [SP],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571244
-MY| AWANI [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571243
-MY| BOLLYONE HD [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571242
-MY| CERIA [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571241
-MY| NAURA [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571239
-MY| OASIS HD [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571238
-MY| PRIMA HD [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571237
-MY| RIA HD [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571236
-MY| STAR VIJAY HD APAC [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571235
-MY| VAANAVIL TV [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571233
-MY| VINMEEN HD [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571232
-MY| WARNA HD [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571231
-MY| XIAO TAI YANG [H],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571230
-MY| AOD 353 [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571229
-MY| AEC HD [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571228
-MY| ANIMAL PLANET HD [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571227
-MY| AOD 351 [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571226
-MY| AOD 352 [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571225
-MY| AOD HD 355 [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571223
-MY| AXN HD [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571222
-MY| CELESTIAL MOVIES [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571218
-MY| CGTN [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571216
-MY| CRIME INVESTIGATION HD [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571215
-MY| CINEMAX HD [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571214
-MY| CLASSIC MOVIES [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571213
-MY| CTI ASIA [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571212
-MY| DISCOVERY SCI HD [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571211
-MY| DISCOVERY HD [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571210
-MY| DISNEY CHANNEL [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571209
-MY| DISNEY JUNIOR [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571208
-MY| DMAX HD [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571206
-MY| eGG NETWORK [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571205
-MY| HBO HD [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571204
-MY| HELLO [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571203
-MY| HGTV HD [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571202
-MY| HISTORY HD [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571201
-MY| HITS MOVIES [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571200
-MY| iQIYI HD [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571198
-MY| TVB CLASSIC [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571197
-MY| KIX HD [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571196
-MY| KPLUS HD [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571195
-MY| Oh!K HD [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571194
-MY| ONE HD [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571193
-MY| QUAN JIA HD [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571192
-MY| SHUANG XING HD [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571191
-MY| SUN TV HD APAC [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571190
-MY| TLC HD [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571189
-MY| TVB E-NEWS [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571188
-MY| TVB JADE [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571187
-MY| TVB XING HE [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571186
-MY| TVBS ASIA [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571185
-MY| WWE NETWORK [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571184
-MY| CELESTIAL CLASSIC MOVIES [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571182
-MY| DISCOVERY ASIA [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571181
-MY| FOOD NETWORK HD [ASTRO],http://mag.trexlive.me:80/4cafe94867/48a12d348c/571179
-MY| ASIAN FOOD CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/534440
-
-PH,#genre#
-PH| GMA PINOY HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/223027
-PH| GMA PINOY (NA),http://mag.trexlive.me:80/4cafe94867/48a12d348c/938920
-PH| GMA NEWS TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/223025
-PH| GMA NEWS TV (NA),http://mag.trexlive.me:80/4cafe94867/48a12d348c/938921
-PH| GMA LIFE TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/223021
-PH| GMA LIFE TV (NA),http://mag.trexlive.me:80/4cafe94867/48a12d348c/938922
-PH| GMA7,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731837
-PH| TFC CANADA,http://mag.trexlive.me:80/4cafe94867/48a12d348c/520932
-PH| TFC SD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731785
-PH| TFC HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731784
-PH| TFC HD EAST,http://mag.trexlive.me:80/4cafe94867/48a12d348c/223022
-PH| TFC ASIA,http://mag.trexlive.me:80/4cafe94867/48a12d348c/520931
-PH| TFC AUSTRALIA,http://mag.trexlive.me:80/4cafe94867/48a12d348c/520935
-PH| TFC EUROPE,http://mag.trexlive.me:80/4cafe94867/48a12d348c/520933
-PH| TFC MIDDLE EAST,http://mag.trexlive.me:80/4cafe94867/48a12d348c/520934
-PH| KAPAMILYA,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731826
-PH| KAPAMILYA CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731825
-PH| KAPATID TV5,http://mag.trexlive.me:80/4cafe94867/48a12d348c/223020
-PH| TV5,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926150
-PH| TV5,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731793
-PH| TV5 MONDE,http://mag.trexlive.me:80/4cafe94867/48a12d348c/330990
-PH| TV5 MONDE ASIE,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731792
-PH| ANC,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926212
-PH| ABS CBN NEWS CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/223029
-PH| ABS CBN SPORTS ACTION,http://mag.trexlive.me:80/4cafe94867/48a12d348c/223028
-PH| BUKO CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926198
-PH| CINEMO,http://mag.trexlive.me:80/4cafe94867/48a12d348c/223080
-PH| CINEMO APAC,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731855
-PH| CINEMO EMEA,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731854
-PH| CINEMO NOLA,http://mag.trexlive.me:80/4cafe94867/48a12d348c/520936
-PH| CINEMA ONE GLOBAL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/223018
-PH| CINEMAX,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731857
-PH| CINEMA 1,http://mag.trexlive.me:80/4cafe94867/48a12d348c/223079
-PH| CNN,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926190
-PH| CNN,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731850
-PH| CNN PHILIPPINES,http://mag.trexlive.me:80/4cafe94867/48a12d348c/330937
-PH| DZRH NEWS,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731845
-PH| DZRH NEWS TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731844
-PH| FILIPINO TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/223019
-PH| INCTV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731828
-PH| INC TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731829
-PH| NET25,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731818
-PH| ONE NEWS  SD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926208
-PH| ONE NEWS HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926160
-PH| ONE NEWS HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926207
-PH| ONE PH,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731816
-PH| PEOPLES TELEVISION,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926144
-PH| PTV4,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731809
-PH| UNTV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731786
-PH| VIVA CINEMA,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731787
-PH| PAY PER VIEW FHD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926159
-PH| PAY PER VIEW SD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926157
-PH| BE IN SPORTS 2,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926196
-PH| BE IN SPORTS 1,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926197
-PH| CINEXPRESS HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926189
-PH| CINEXPRESS SD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926188
-PH| GIGAPLAY 1,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926142
-PH| GIGAPLAY 2,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926141
-PH| GIGAPLAY 3,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926140
-PH| GIGAPLAY 4,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926139
-PH| FIGHT,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731842
-PH| NBA PREMIUM HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926165
-PH| NBA PREMIUM FHD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926143
-PH| HORSE RACING,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731831
-PH| ONE SPORTS PLUS (HYPER HD),http://mag.trexlive.me:80/4cafe94867/48a12d348c/926161
-PH| ONE SPORT,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731814
-PH| PREMIER FOOTBALL HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926156
-PH| PREMIER SPORTS HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926155
-PH| PREMIER TENNIS HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926154
-PH| TAP SPORTS,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926147
-PH| TAP MOVIES HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926152
-PH| TAP TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926151
-PH| TAP ACTION FLIX HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926149
-PH| TAP EDGE CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926148
-PH| AL JAZEERA,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926205
-PH| ANIPLUS CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926202
-PH| ANIMAL PLANET,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926204
-PH| BBC EARTH HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926201
-PH| BBC WORLD NEWS,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926200
-PH| CCTV 4,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926193
-PH| CNBC,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926191
-PH| HISTORY HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926175
-PH| HISTORY 2,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926179
-PH| HBO HITS HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926178
-PH| HBO SIGNALTURE,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926177
-PH| FASHION TV HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926182
-PH| FOOD NETWORK HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926181
-PH| FRANCE24 DR,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926180
-PH| HGTV HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926176
-PH| HITS HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926174
-PH| NAT GEO SD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926167
-PH| NAT GEO WILD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926166
-PH| NICK JR,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926163
-PH| ABC AUSTRALIA,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731868
-PH| PARAMOUNT CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926158
-PH| EWTN,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926210
-PH| NHK WORLD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926209
-PH| ARIRANG TV WORLD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926203
-PH| BOOMERANG,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926199
-PH| BLUE ANT EXTREME CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926194
-PH| CLTV36 DR,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926192
-PH| CRIME INVESTIGATION SD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926187
-PH| DEPED,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926186
-PH| DREAMWORKS HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926185
-PH| EGG,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926184
-PH| EWTN DR,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926183
-PH| TELERADIO,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926211
-PH| JEEPNEY TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926173
-PH| K-PLUS CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926172
-PH| KIX HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926171
-PH| MTV PINOY,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926170
-PH| METRO CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926169
-PH| MOONBUG KIDS SD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926168
-PH| NHK JAPAN_DR,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926164
-PH| OLYMPICS POP-UP CHANNEL MN,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926162
-PH| ROCK ENTERTAINMENT,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926153
-PH| TECH STORM CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926146
-PH| UAAP VARSITY CH,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926145
-PH| WARNER HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926138
-PH| AFN,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731866
-PH| ANIMAX,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731865
-PH| ARABIC TFC,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731864
-PH| AXN,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731863
-PH| BLUE ANT ENTERTAINMENT,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731862
-PH| CARTOON NETWORK 4K,http://mag.trexlive.me:80/4cafe94867/48a12d348c/330932
-PH| CARTOON NW,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731861
-PH| CELESTIAL MOV PINOY,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731860
-PH| CGTV DOC,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731859
-PH| PBA RUSH,http://mag.trexlive.me:80/4cafe94867/48a12d348c/914598
-PH| CLTV 36,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731852
-PH| CNA,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731851
-PH| CRIME INVESTIRAGTIEN,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731848
-PH| DISCOVERY,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731847
-PH| DISCOVERY ASIA,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731846
-PH| ETC,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731843
-PH| GCTV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731841
-PH| HBO FAMILY,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731836
-PH| HBO HITS,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731835
-PH| HILSONG CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731834
-PH| HITS MOVIES,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731833
-PH| HOPE CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731832
-PH| IBC13,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731830
-PH| RJTV DR,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731827
-PH| KBS WORLD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731824
-PH| KNOWLEDGE CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731823
-PH| LIFESTYLE NETWORK,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731869
-PH| LIFETIME,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731822
-PH| LIGHT TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731821
-PH| MOR,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731820
-PH| MYX TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/520937
-PH| NICK,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731817
-PH| OUTDOOR CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731813
-PH| PBO,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731812
-PH| PINOY XTREME,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731811
-PH| QTV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731808
-PH| SARI SARI,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731807
-PH| SHOPTV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731806
-PH| SMNI,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731805
-PH| TELENOVELA,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731804
-PH| TFC,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731803
-PH| TFC USA,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731797
-PH| THILL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731796
-PH| TLC,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731795
-PH| TRAVEL CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731794
-PH| TVN,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731790
-PH| TVSHOP,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731789
-PH| ONE SCREEN,http://mag.trexlive.me:80/4cafe94867/48a12d348c/731815
-PH| A2Z,http://mag.trexlive.me:80/4cafe94867/48a12d348c/926206
-
 ID,#genre#
-ID| TV9,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683196
-ID| TVRI,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683195
-ID| KOMPASTV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683194
-ID| MNC NEWS,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683193
-ID| DW,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683192
-ID| FRANCE24,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683191
-ID| AL JAZEERA ENGLISH,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683190
-ID| MNC SHOP SMART,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683189
-ID| MNC ENTERTAINMENT,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683188
-ID| ABC AUSTRALIA PLUS,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683187
-ID| CNBC,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683186
-ID| NEWS ASIA CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683185
-ID| TV5 MONDE ASIA,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683184
-ID| NHK WORLD PREMIUM,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683183
-ID| BERITA SATU,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683182
-ID| METRO TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683181
-ID| JAK TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683180
-ID| FOX NEWS,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683179
-ID| INDOSIAR,http://mag.trexlive.me:80/4cafe94867/48a12d348c/994885
-ID| CNN,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683178
-ID| DISNEY CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683176
-ID| NICKELODEON,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683175
-ID| CARTOON NETWORK,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683174
-ID| WARNER TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683173
-ID| BOOMERANG,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683172
-ID| DISNEY XD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683171
-ID| DISNEY JUNIOR,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683170
-ID| MIAOMI,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683169
-ID| NICK JR,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683168
-ID| BABY TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683167
-ID| KIDS TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683166
-ID| ANIMAX,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683165
 #### MOVIES ####,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683164
-ID| HITS MOVIES,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683163
-ID| FOX MOVIES ACTION,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683162
+ID| ABC AUSTRALIA PLUS,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683187
+ID| AL JAZEERA ENGLISH,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683190
+ID| ANIMAX,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683165
+ID| ANTV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683153
+ID| AXN,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683144
+ID| BABY TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683167
+ID| BERITA SATU,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683182
+ID| BOOMERANG,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683172
+ID| CARTOON NETWORK,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683174
+ID| CELESTIAL MOVIES,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683142
+ID| CINEMA WORLD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683146
 ID| CINEMAX,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683161
+ID| CNBC,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683186
+ID| CNN,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683178
+ID| DAAI TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683147
+ID| DISNEY CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683176
+ID| DISNEY JUNIOR,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683170
+ID| DISNEY XD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683171
+ID| DW,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683192
+ID| FMN,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683143
+ID| FOX,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683157
 ID| FOX CRIME,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683160
 ID| FOX FAMILY MOVIES,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683159
+ID| FOX MOVIES ACTION,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683162
 ID| FOX MOVIES PREMIUM,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683158
-ID| FOX,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683157
-ID| HBO SIGNATURE,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683156
-ID| ZEE BIOSKOP,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683155
-ID| THRILL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683154
-ID| ANTV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683153
+ID| FOX NEWS,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683179
+ID| FRANCE24,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683191
 ID| HBO,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683152
-ID| HBO HITS,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683151
 ID| HBO FAMILY,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683150
-ID| TVN MOVIES,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683149
-ID| TVN,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683148
-ID| DAAI TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683147
-ID| CINEMA WORLD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683146
+ID| HBO HITS,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683151
+ID| HBO SIGNATURE,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683156
 ID| HITS,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683145
-ID| AXN,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683144
-ID| FMN,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683143
-ID| CELESTIAL MOVIES,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683142
+ID| HITS MOVIES,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683163
+ID| INDOSIAR,http://mag.trexlive.me:80/4cafe94867/48a12d348c/994885
+ID| JAK TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683180
+ID| KIDS TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683166
+ID| KOMPASTV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683194
+ID| METRO TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683181
+ID| MIAOMI,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683169
+ID| MNC ENTERTAINMENT,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683188
+ID| MNC NEWS,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683193
+ID| MNC SHOP SMART,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683189
+ID| NEWS ASIA CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683185
+ID| NHK WORLD PREMIUM,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683183
+ID| NICK JR,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683168
+ID| NICKELODEON,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683175
+ID| THRILL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683154
+ID| TV5 MONDE ASIA,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683184
+ID| TV9,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683196
+ID| TVN,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683148
+ID| TVN MOVIES,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683149
+ID| TVRI,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683195
+ID| WARNER TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683173
+ID| ZEE BIOSKOP,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683155
 
 ID SPORTS,#genre#
-ID| SOCCER CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683140
 ID| BEIN SPORTS 1,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683139
 ID| BEIN SPORTS 2,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683138
+ID| FIGHT SPORTS,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683135
 ID| FOX SPORTS 2,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683137
 ID| FOX SPORTS 3,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683136
-ID| FIGHT SPORTS,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683135
 ID| KIX,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683134
 ID| MNC SPORTS,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683133
+ID| SOCCER CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683140
 
 ID ENTERTAINMENT,#genre#
-ID| FOX LIFE,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683131
-ID| SONY ONE,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683130
-ID| LIFETIME,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683129
-ID| LIFESTYLE FASHION,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683128
-ID| ASIAN FOOD CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683127
-ID| INFOTAINMENT,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683126
-ID| LIFE,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683125
-ID| VISION PRIME,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683124
-ID| CHANNEL V,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683123
-ID| BESMART,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683122
-ID| GTV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683121
-ID| SCTV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683119
-ID| MNC SHOP TRENDY,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683118
-ID| SCM,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683117
-ID| TRANS7,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683116
-ID| JTV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683115
-ID| BALITV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683114
 ID| &TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683113
-ID| ZEE NEWS,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683112
-ID| RISALAL TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683111
-ID| CCM,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683110
-ID| TLC,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683109
-ID| TV MUHAMMADIYAH,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683108
-ID| BANDUNG TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683107
-ID| TAWAF TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683106
-ID| OK TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683105
-ID| ID X,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683104
-ID| MUSLIM TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683103
 ID| AL QURAN AL KAREM,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683102
-ID| TV ONE,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683101
-ID| TRANSTV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683100
-ID| RCTI,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683099
-ID| MNC TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683098
-ID| HGTV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683097
-ID| SCM LEGEND,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683096
-ID| RTV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683095
+ID| ASIAN FOOD CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683127
+ID| BALITV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683114
+ID| BANDUNG TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683107
+ID| BESMART,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683122
+ID| CCM,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683110
+ID| CHANNEL V,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683123
 ID| EWTN,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683094
+ID| FOX LIFE,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683131
+ID| GTV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683121
+ID| HGTV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683097
+ID| ID X,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683104
+ID| INFOTAINMENT,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683126
+ID| JTV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683115
+ID| LIFE,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683125
+ID| LIFESTYLE FASHION,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683128
+ID| LIFETIME,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683129
+ID| MNC SHOP TRENDY,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683118
+ID| MNC TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683098
+ID| MUSLIM TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683103
 ID| NET.,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683093
+ID| OK TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683105
+ID| RCTI,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683099
+ID| RISALAL TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683111
+ID| RTV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683095
+ID| SCM,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683117
+ID| SCM LEGEND,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683096
+ID| SCTV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683119
+ID| SONY ONE,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683130
+ID| TAWAF TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683106
+ID| TLC,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683109
+ID| TRANS7,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683116
+ID| TRANSTV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683100
+ID| TV MUHAMMADIYAH,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683108
+ID| TV ONE,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683101
+ID| VISION PRIME,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683124
+ID| ZEE NEWS,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683112
 
 ID DOCUMENTARY,#genre#
-ID| HISTORY,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683091
-ID| DISCOVERY CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683090
-ID| NAT GEO WILD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683089
-ID| CRIME INVESTIGATION,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683088
-ID| NAT GEO PEOPLE,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683087
-ID| NAT GEO,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683086
 ID| ANIMAL PLANET,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683085
+ID| CRIME INVESTIGATION,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683088
+ID| DISCOVERY CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683090
+ID| HISTORY,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683091
+ID| NAT GEO,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683086
+ID| NAT GEO PEOPLE,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683087
+ID| NAT GEO WILD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/683089
 
 TH,#genre#
+TH| 13SIAM THAI,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164625
+TH| ADL USA TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164626
+TH| AIR TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164627
+TH| AMARIN TV THAI HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164628
+TH| ASTV THAI HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164630
+TH| BAYON HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164631
+TH| BLOOMBERG,http://mag.trexlive.me:80/4cafe94867/48a12d348c/387479
+TH| BLOOMERANG THAI HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164619
+TH| BRIAN TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164635
+TH| CAMBODIA TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164638
+TH| CARTOON CLUB THAI,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164639
 TH| CARTOON NETWORK,http://mag.trexlive.me:80/4cafe94867/48a12d348c/228686
-TH| MIX MAJOR,http://mag.trexlive.me:80/4cafe94867/48a12d348c/228619
-TH| O SHOPPING HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/228614
-TH| THAI 5 HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164769
-TH| LAO CHAMPA TV 2,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164768
-TH| YATEEM TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164767
-TH| WHITE CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164764
-TH| VATI LAO,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164762
-TH| VANPHENH TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164761
-TH| UNIQUELY THAI,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164759
-TH| TVMUSLIM THAI,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164758
-TH| TVK KHMER,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164757
-TH| TV9 KHMER,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164756
-TH| TV5 THAI HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164755
-TH| TV5 KHMER,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164754
-TH| TV CONGRESS,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164752
-TH| TRUE 4U THAI HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164751
-TH| TNN24Thai,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164750
-TH| TNN 24 HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164749
-TH| THAIRATHTHAI HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164748
-TH| THAIRATH HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164747
-TH| THAIRATH 32,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164746
-TH| THAI 8 HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164744
-TH| TEA TV KHMER,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164740
-TH| TEA TV HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164739
-TH| TATV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164738
-TH| STOU CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164737
+TH| CH8 THAI,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164640
+TH| CNN HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/387478
 TH| CTB TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164736
-TH| SIENG KHAEN LAO TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164735
-TH| SIENG KASEEP TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164734
-TH| SENATE THAI HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164733
-TH| SEA TV NEW,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164732
-TH| TCNN TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164730
-TH| PNTV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164728
-TH| PNN TV HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164727
-TH| PHKA RUMDUAL MUSIC,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164726
-TH| PBS THAI,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164725
-TH| OY LAO TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164724
-TH| OH MUANG LAO HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164723
-TH| NOW 26,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164722
-TH| NOW-TVTHAI HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164721
-TH| NING TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164720
-TH| NBT HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164717
-TH| NATIONAL REFORM COUNCIL TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164715
-TH| MYANMAR MRTV 4,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164712
-TH| MYANMAR CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164710
-TH| MYANMAR CHANNEL 7,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164708
-TH| MY TV KHMER,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164706
+TH| CTN KHMER,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164641
+TH| CVA HMONG FRESNO,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164643
+TH| DAO LANE XANG,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164644
+TH| DDTV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164645
+TH| DOPA CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164646
+TH| ETV KHMER,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164647
+TH| FOX HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164615
+
+TH| GMM GRAMMY GOLD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164620
+TH| GMM ONE HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164651
+TH| GMM-ONE THAI,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164652
+TH| GOOD IDEA,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164654
+TH| GOOD IDEA TV USA,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164621
+TH| GREEN CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164655
+TH| HIGH SHOPPING TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164658
+TH| HMONG FRESNO TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164659
+TH| HMONG LAO TV  HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164660
+TH| HMONG USA TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164662
+TH| HOUNG FA,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164663
+TH| ISTV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164664
+TH| KHOMSANH TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164665
+TH| LAO AMERICAN,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164666
+TH| LAO CHAMPA TV 1,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164667
+TH| LAO CHAMPA TV 2,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164768
+TH| LAO CHAMPA TV 3,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164668
+TH| LAO NATIONAL TV 3,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164670
+TH| LAO PEOPLE POWER,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164671
+TH| LAO PSTV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164672
+TH| LAO SV TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164674
+TH| LAO THAI TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164675
+TH| LAO TV FREE ASIA,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164676
+TH| LAOS PLANET TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164677
+TH| LONE SINH LAO TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164678
+TH| LOOK THOONG TV HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164679
+TH| LS TV 1,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164680
+TH| M CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164681
+TH| MALIMAR LAO AND THAI MUSIC,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164682
+TH| MCOT-FAMILY THAI HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164685
+TH| MIX MAJOR,http://mag.trexlive.me:80/4cafe94867/48a12d348c/228619
+TH| MONO+,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164616
+TH| MSJ TV KHMER,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164687
+TH| MV LAO,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164688
+TH| MVTV - ESAN HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164692
+TH| MVTV- 55CH HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164689
+TH| MVTV FIVE HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164693
+TH| MVTV HAPPY TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164694
 TH| MVTV HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164705
-TH| MVTV-WSM HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164704
-TH| MVTV-VARIETY TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164703
+TH| MVTV-CH6 HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164690
+TH| MVTV-DO HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164691
+TH| MVTV-MAJOR HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164695
+TH| MVTV-MHONG HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164696
+TH| MVTV-MIXMAJOR HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164697
+TH| MVTV-MML HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164698
+TH| MVTV-MVLAO HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164699
+TH| MVTV-MVM HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164700
 TH| MVTV-THAIBAAN HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164702
 TH| MVTV-TVB DRAMA,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164701
-TH| MVTV-MVM HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164700
-TH| MVTV-MVLAO HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164699
-TH| MVTV-MML HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164698
-TH| MVTV-MIXMAJOR HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164697
-TH| MVTV-MHONG HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164696
-TH| MVTV-MAJOR HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164695
-TH| MVTV HAPPY TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164694
-TH| MVTV FIVE HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164693
-TH| MVTV - ESAN HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164692
-TH| MVTV-DO HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164691
-TH| MVTV-CH6 HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164690
-TH| MVTV- 55CH HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164689
-TH| MV LAO,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164688
-TH| MSJ TV KHMER,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164687
-TH| MCOT-FAMILY THAI HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164685
-TH| MALIMAR LAO AND THAI MUSIC,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164682
-TH| M CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164681
-TH| LS TV 1,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164680
-TH| LOOK THOONG TV HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164679
-TH| LONE SINH LAO TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164678
-TH| LAOS PLANET TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164677
-TH| LAO TV FREE ASIA,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164676
-TH| LAO THAI TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164675
-TH| LAO SV TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164674
-TH| LAO PSTV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164672
-TH| LAO PEOPLE POWER,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164671
-TH| LAO NATIONAL TV 3,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164670
-TH| LAO CHAMPA TV 3,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164668
-TH| LAO CHAMPA TV 1,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164667
-TH| LAO AMERICAN,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164666
-TH| KHOMSANH TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164665
-TH| ISTV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164664
-TH| HOUNG FA,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164663
-TH| HMONG USA TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164662
-TH| HMONG LAO TV  HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164660
-TH| HMONG FRESNO TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164659
-TH| HIGH SHOPPING TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164658
-TH| GREEN CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164655
-TH| GOOD IDEA,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164654
-TH| GMM-ONE THAI,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164652
-TH| GMM ONE HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164651
-TH| ZEEHUU  HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164648
-TH| ETV KHMER,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164647
-TH| DOPA CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164646
-TH| DDTV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164645
-TH| DAO LANE XANG,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164644
-TH| CVA HMONG FRESNO,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164643
-TH| CTN KHMER,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164641
-TH| CH8 THAI,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164640
-TH| CARTOON CLUB THAI,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164639
-TH| CAMBODIA TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164638
-TH| BRIAN TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164635
-TH| BAYON HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164631
-TH| ASTV THAI HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164630
-TH| AMARIN TV THAI HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164628
-TH| AIR TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164627
-TH| ADL USA TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164626
-TH| 13SIAM THAI,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164625
-TH|  RSIAM,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164622
-TH|  GOOD IDEA TV USA,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164621
-TH|  GMM GRAMMY GOLD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164620
-TH|  BLOOMERANG THAI HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164619
-TH| MONO+,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164616
-TH| FOX HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164615
-TH| BLOOMBERG,http://mag.trexlive.me:80/4cafe94867/48a12d348c/387479
-TH| CNN HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/387478
+TH| MVTV-VARIETY TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164703
+TH| MVTV-WSM HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164704
+TH| MY TV KHMER,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164706
+TH| MYANMAR CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164710
+TH| MYANMAR CHANNEL 7,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164708
+TH| MYANMAR MRTV 4,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164712
+TH| NATIONAL REFORM COUNCIL TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164715
 TH| NBA TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/387475
+TH| NBT HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164717
 TH| NICKELODEON,http://mag.trexlive.me:80/4cafe94867/48a12d348c/387390
+TH| NING TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164720
+TH| NOW 26,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164722
+TH| NOW-TVTHAI HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164721
+TH| O SHOPPING HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/228614
+TH| OH MUANG LAO HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164723
+TH| OY LAO TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164724
 TH| PARAMOUNT CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/387394
+TH| PBS THAI,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164725
+TH| PHKA RUMDUAL MUSIC,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164726
+TH| PNN TV HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164727
+TH| PNTV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164728
+TH| RSIAM,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164622
 TH| SABAIDEE TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/387380
+TH| SEA TV NEW,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164732
+TH| SENATE THAI HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164733
+TH| SIENG KASEEP TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164734
+TH| SIENG KHAEN LAO TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164735
+TH| STOU CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164737
+TH| TATV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164738
+TH| TCNN TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164730
+TH| TEA TV HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164739
+TH| TEA TV KHMER,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164740
+TH| THAI 5 HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164769
+TH| THAI 8 HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164744
 TH| THAI THAI CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/387469
+TH| THAIRATH 32,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164746
+TH| THAIRATH HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164747
+TH| THAIRATHTHAI HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164748
+TH| TNN 24 HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164749
+TH| TNN24Thai,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164750
+TH| TRUE 4U THAI HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164751
 TH| TRUESPORTS 2 SD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/387476
 TH| TRUESPORTS 7 SD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/387477
+TH| TV CONGRESS,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164752
+TH| TV5 KHMER,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164754
+TH| TV5 THAI HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164755
+TH| TV9 KHMER,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164756
+TH| TVK KHMER,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164757
+TH| TVMUSLIM THAI,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164758
+TH| UNIQUELY THAI,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164759
+TH| VANPHENH TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164761
+TH| VATI LAO,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164762
+TH| WHITE CHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164764
+TH| YATEEM TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164767
+TH| ZEEHUU  HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/164648
 
 KR,#genre#
 SKR| ARIRANG (NA),http://mag.trexlive.me:80/4cafe94867/48a12d348c/156436
-SKR| CTS (NA),http://mag.trexlive.me:80/4cafe94867/48a12d348c/156434
-SKR| EBS (NA),http://mag.trexlive.me:80/4cafe94867/48a12d348c/156431
-SKR| KBS WORLD (NA),http://mag.trexlive.me:80/4cafe94867/48a12d348c/156437
-SKR| MBC (NA),http://mag.trexlive.me:80/4cafe94867/48a12d348c/156429
-SKR| MBN (NA),http://mag.trexlive.me:80/4cafe94867/48a12d348c/156430
-SKR| NATGEO (NA),http://mag.trexlive.me:80/4cafe94867/48a12d348c/156432
-SKR| SBS (NA),http://mag.trexlive.me:80/4cafe94867/48a12d348c/156426
-SKR| SBS PLUS (NA),http://mag.trexlive.me:80/4cafe94867/48a12d348c/156427
-SKR| TAN (NA),http://mag.trexlive.me:80/4cafe94867/48a12d348c/156433
-SKR| TVN (NA),http://mag.trexlive.me:80/4cafe94867/48a12d348c/156435
-SKR| YTN  (NA),http://mag.trexlive.me:80/4cafe94867/48a12d348c/156428
 SKR| ARTE,http://mag.trexlive.me:80/4cafe94867/48a12d348c/89499
 SKR| BBS TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/89498
 SKR| CCHANNEL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/89497
 SKR| CPBC TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/89494
 SKR| CTS,http://mag.trexlive.me:80/4cafe94867/48a12d348c/89493
+SKR| CTS (NA),http://mag.trexlive.me:80/4cafe94867/48a12d348c/156434
+SKR| EBS (NA),http://mag.trexlive.me:80/4cafe94867/48a12d348c/156431
 SKR| EBS 2  HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/89487
 SKR| EBS E HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/89492
 SKR| EBS FM HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/89491
@@ -734,6 +340,7 @@ SKR| GS SHOP,http://mag.trexlive.me:80/4cafe94867/48a12d348c/89479
 SKR| HOME & SHOPPING,http://mag.trexlive.me:80/4cafe94867/48a12d348c/89478
 SKR| HYUNDAI HMALL,http://mag.trexlive.me:80/4cafe94867/48a12d348c/89477
 SKR| IM SHOPPING,http://mag.trexlive.me:80/4cafe94867/48a12d348c/89476
+SKR| KBS WORLD (NA),http://mag.trexlive.me:80/4cafe94867/48a12d348c/156437
 SKR| KBS1 TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/89510
 SKR| KBS2,http://mag.trexlive.me:80/4cafe94867/48a12d348c/89509
 SKR| KCTV  CH05,http://mag.trexlive.me:80/4cafe94867/48a12d348c/89472
@@ -744,15 +351,23 @@ SKR| KFN TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/89468
 SKR| KTV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/89506
 SKR| LOTTE HOMESHOPPING,http://mag.trexlive.me:80/4cafe94867/48a12d348c/89467
 SKR| M20 TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/89505
+SKR| MBC (NA),http://mag.trexlive.me:80/4cafe94867/48a12d348c/156429
 SKR| MBC SPORTS  TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/89504
+SKR| MBN (NA),http://mag.trexlive.me:80/4cafe94867/48a12d348c/156430
 SKR| MTN,http://mag.trexlive.me:80/4cafe94867/48a12d348c/89466
+SKR| NATGEO (NA),http://mag.trexlive.me:80/4cafe94867/48a12d348c/156432
 SKR| NS HOME SHOPPING,http://mag.trexlive.me:80/4cafe94867/48a12d348c/89465
 SKR| OBS GYEONGIN TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/89464
 SKR| OBS W,http://mag.trexlive.me:80/4cafe94867/48a12d348c/89463
 SKR| OCN TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/89502
 SKR| R TOMATO TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/89461
 SKR| RUTC TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/89460
+SKR| SBS (NA),http://mag.trexlive.me:80/4cafe94867/48a12d348c/156426
+SKR| SBS PLUS (NA),http://mag.trexlive.me:80/4cafe94867/48a12d348c/156427
+SKR| TAN (NA),http://mag.trexlive.me:80/4cafe94867/48a12d348c/156433
+SKR| TVN (NA),http://mag.trexlive.me:80/4cafe94867/48a12d348c/156435
 SKR| YES TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/89453
+SKR| YTN  (NA),http://mag.trexlive.me:80/4cafe94867/48a12d348c/156428
 
 JP,#genre#
 JP| ANIMAX,http://mag.trexlive.me:80/4cafe94867/48a12d348c/1076052
@@ -762,6 +377,7 @@ JP| BS FUJI TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/1076049
 JP| CGTN,http://mag.trexlive.me:80/4cafe94867/48a12d348c/763889
 JP| J SPORTS 1,http://mag.trexlive.me:80/4cafe94867/48a12d348c/1076047
 JP| J SPORTS 2,http://mag.trexlive.me:80/4cafe94867/48a12d348c/1076046
+JP| JAPANIM TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/1079723
 JP| KIRIN,http://mag.trexlive.me:80/4cafe94867/48a12d348c/1076045
 JP| MBS,http://mag.trexlive.me:80/4cafe94867/48a12d348c/1076044
 JP| NHK,http://mag.trexlive.me:80/4cafe94867/48a12d348c/763888
@@ -774,5 +390,4 @@ JP| NHK WORLD PREMIUM,http://mag.trexlive.me:80/4cafe94867/48a12d348c/763884
 JP| NIPPON TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/1076043
 JP| TBS,http://mag.trexlive.me:80/4cafe94867/48a12d348c/1076038
 JP| TOKYO MX1,http://mag.trexlive.me:80/4cafe94867/48a12d348c/1076037
-JP| JAPANIM TV,http://mag.trexlive.me:80/4cafe94867/48a12d348c/1079723
 JP| TOKYO NOW HD,http://mag.trexlive.me:80/4cafe94867/48a12d348c/763885
