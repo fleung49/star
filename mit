@@ -550,29 +550,15 @@ TVB星河,http://112.92.129.96:9898/hls/122/index.m3u8
 凤凰香港,video://https://www.faintv.com/channel/18965
 凤凰香港,video://http://115.190.252.60/gangaotai/play.php?name=凤凰香港
 凤凰美洲台,video://http://115.190.252.60/gangaotai/play.php?name=凤凰美洲
-凤凰美洲台,http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1A:79:7E:2F:ED&stream=156408
+凤凰美洲台,http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1A:79:00:3D:60&stream=156408
 HOY77,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hoy77.flv
 HOY77,http://120.234.44.98:18180/TV00000000000000000036@HHZT
 HOY77,https://cdn6.cc.cd/163189/hoy
 HOY77,https://fast.hidns.vip/163189/hoy
-HOY78,https://hrtv.118138.xyz/hr/SE9ZIDc4.m3u8
 HOY78,https://cdn.123.rr.kg/163189/hoy78
-HOY剧集台,https://cdn11.163189.xyz/163189/c4df21397505587b
-HOY生活台,https://cdn11.163189.xyz/163189/c88d2a936daf88fb
-HOY怪谈台,https://cdn11.163189.xyz/163189/35f8613e99c59724
-HOY体育台,https://cdn11.163189.xyz/163189/19256090154aa9e9
-RTHK31,https://cdn.123.rr.kg/163189/rthk31
 RTHK31,https://fast.hidns.vip/163189/rthk31
 RTHK32,https://fast.hidns.vip/163189/rthk32
-RTHK32,https://cdn.123.rr.kg/163189/rthk32
-NOW新闻台,https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8
-NOW新闻台,https://fast.hidns.vip/163189/now
-NOW新闻台,https://cdn.123.rr.kg/163189/now
 NOW新闻台,http://psyl11.dyndns.tv:35451/live/axdynowtream/fSlawNmh15/23.ts
-Now爆谷台,https://hrtv.118138.xyz/hr/Tk9X54iG6LC357Kk.m3u8
-NOW星影台,https://hrtv.118138.xyz/hr/Tk9X5pif5b2x57Kk.m3u8
-Now-华剧台,rtmp://pull-mpeg-hs-cny-f5.douyincdn.com/live/xiangjiaoge-huaju
-Now-紫金台,rtmp://pull-mpeg-hs-cny-f5.douyincdn.com/live/xiangjiaoge-zijin
 ViuTV,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv
 ViuTV,http://120.234.44.98:18180/TV00000000000000000037@HHZT
 ViuTVsix,http://120.234.44.98:18180/TV00000000000000000084@HHZT
@@ -580,9 +566,6 @@ ViuTVsix,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu6.flv
 香港国际,http://player4.juyun.tv/camera/158562106.m3u8
 香港C+頻道,http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/index.m3u8
 星空卫视,http://xhyx.gz.cn:1698/hls/35/index.m3u8
-星空卫视,http://iot-mqqt.111yao.cn:8080/live/diyp_xingkong.m3u8
-星空音乐,http://iot-mqqt.111yao.cn:8080/live/diyp_channelv.m3u8
-星空电影,http://iot-mqqt.111yao.cn:8080/live/diyp_starmovies.m3u8
 澳視澳門,http://112.92.129.96:9898/hls/135/index.m3u8
 澳視澳門,https://cdn6.cc.cd/163189/asam
 澳視衛星,https://cdn6.cc.cd/163189/as
@@ -663,13 +646,7 @@ KTSF26洛杉磯三藩市,http://38.64.72.148/hls/modn/list/4026/playlist.m3u8
 中視,http://74.91.26.218:82/live/ctv.m3u8
 中视经典,http://167.88.62.43:64008/0.ts
 中视菁采,http://167.88.62.43:64009/0.ts
-TVBS,https://hrtv.118138.xyz/hr/VFZCUw.m3u8
-TVBS亚洲,https://hrtv.118138.xyz/hr/VFZCU-S6mua0sg.m3u8
-TVBS新闻,https://hrtv.118138.xyz/hr/VFZCU-aWsOmXuw.m3u8
-TVBS欢乐,https://hrtv.118138.xyz/hr/VFZCU-asouS5kA.m3u8
-TVBS精彩,https://hrtv.118138.xyz/hr/VFZCU-eyvuW9qQ.m3u8
 TVBS亞洲台,video://https://m.italkbbtv.com/live/62cc940d4725b5305843ac53
-东森新闻,https://hrtv.118138.xyz/hr/5Lic5qOu5paw6Ze7.m3u8
 东森超视 34.5,http://38.64.72.148/hls/modn/list/2013/chunklist0.m3u8
 年代新闻,https://cdn.19891230.eu.org/api/Era-News/index.m3u8
 年代新闻,http://31.43.191.125:8080/restream/restream/34869
@@ -681,7 +658,6 @@ TVBS亞洲台,video://https://m.italkbbtv.com/live/62cc940d4725b5305843ac53
 龙华洋片,https://8.fast.hidns.vip/163189/lhyp
 龙华卡通,https://8.fast.hidns.vip/163189/lhkt
 海峡卫视,https://10.fast.hidns.vip/163189/hxws/
-海峡卫视,https://cdn16.123.rr.kg/163189/hxws
 海峡卫视,http://38.64.72.148:80/hls/modn/list/4009/playlist.m3u8
 广东卫视HD,http://74.91.26.218:82/live/gdwshd.m3u8
 广东卫视HD,http://38.75.136.137:98/gslb/dsdqpub/gdwshd.m3u8?auth=testpub
@@ -707,12 +683,9 @@ TVBS亞洲台,video://https://m.italkbbtv.com/live/62cc940d4725b5305843ac53
 广东经济科教,http://173.208.234.146/live/gdtvs1.m3u8
 广东影视,http://173.208.234.146/live/gdtvs4.m3u8
 广东少儿,http://173.208.234.146/live/gdtvs5.m3u8
-广州新闻,https://cdn16.123.rr.kg/163189/gzxw
-广州新闻,http://47.108.20.161:8866/guangdong/guangzhou.php?id=xinwen
 广州新闻,https://tencentplaybusiness.gztv.com/live/xinwen.m3u8
 广州综合,https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
 广州综合,https://tencentplaygzrb01.gztv.com/live/zonghes.m3u8
-广州综合,https://cdn16.123.rr.kg/163189/gzzh
 深圳卫视HD,http://74.91.26.218:82/live/szwshd.m3u8
 深圳卫视HD,http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub
 浙江卫视4k,https://ali-xwl.cztv.com/live/channel4k2160p.m3u8
@@ -720,11 +693,11 @@ TVBS亞洲台,video://https://m.italkbbtv.com/live/62cc940d4725b5305843ac53
 东方卫视,http://58.245.255.38:8888/tsfile/live/0107_1.m3u8?key=txiptv&amp;authid=0
 海南卫视,http://38.75.136.137:98/gslb/dsdqpub/hinwshd.m3u8?auth=testpub
 三沙卫视,http://38.75.136.137:98/gslb/dsdqpub/ssws.m3u8?auth=testpub
-FAIRCHILD EAST,http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1A:79:7E:2F:ED&stream=90350
-FAIRCHILD WEST,http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1A:79:7E:2F:ED&stream=90351
+FAIRCHILD EAST,http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1A:79:00:3D:60&stream=90350
+FAIRCHILD WEST,http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1A:79:00:3D:60&stream=90351
 FAITCHILD 1,http://167.88.62.43:64026/0.ts
 FAITCHILD 2,http://167.88.62.43:64022/0.ts
-FAIRCHILD 2,http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1A:79:7E:2F:ED&stream=90352
+FAIRCHILD 2,http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1A:79:00:3D:60&stream=90352
 
 📚hls 112,#genre#
 CCTV1,http://112.92.129.96:9898/hls/18/index.m3u8
