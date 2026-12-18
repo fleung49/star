@@ -490,7 +490,7 @@ TVG2,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/54972
 无线新闻,http://120.234.44.98:18180/TV00000000000000000034@HHZT
 无线新闻,http://ysift55.xyz/9F54C43547F0/28EB3B5ABFD4/616461
 无线新闻,http://main.light-ott.net:80/play/live.php?extension=ts&mac=00:1A:79:C6:EE:76&stream=1495601
-无线新闻,http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1B:79:F8:48:30&stream=153399
+无线新闻,http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1A:79:00:3D:60&stream=153399
 翡翠台,http://ktpremium.world:2095/live/80996723/20332/492383.ts
 翡翠台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
 翡翠台,http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -657,19 +657,22 @@ KTSF26洛杉磯三藩市,http://38.64.72.148/hls/modn/list/4026/playlist.m3u8
 寰宇新闻台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv
 寰宇新闻台,http://206.187.210.30/sf/dk/dk.php?act=play&p=aHR0cDovLzEyOC4xNC4yMDYuMTY2L3B1bGwtZjUtbXB0Y3AuZmxpdmUuZG91eWluY2RuLmNvbS9saXZlL2h5eHcuZmx2&key=888
 寰宇新闻台,http://ktpremium.world:2095/live/80996723/20332/857803.ts
+寰宇新闻台,http://122.117.52.171:50007/litv-longturn14/index.m3u8?token=5iJ9eQRpMPrkYRqehLPH6bVTogyOzu016v2gydVSLrnIxsD9GzXdMnZ4GvaM9n8z&proxy=true
+寰宇新闻台湾台,http://122.117.52.171:50007/4gtv-4gtv156/index.m3u8?token=5iJ9eQRpMPrkYRqehLPH6bVTogyOzu016v2gydVSLrnIxsD9GzXdMnZ4GvaM9n8z&proxy=true
 寰宇新闻台湾台,http://ktpremium.world:2095/live/80996723/20332/1003301.ts
+寰宇財經,http://122.117.52.171:50007/4gtv-4gtv158/index.m3u8?token=5iJ9eQRpMPrkYRqehLPH6bVTogyOzu016v2gydVSLrnIxsD9GzXdMnZ4GvaM9n8z&proxy=true
 中天新闻,http://ktpremium.world:2095/live/80996723/20332/870539.ts
 中天新闻,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=1&s=3
 中天新闻,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=141&s=11
 中天新闻,http://206.187.210.30/sf/dk/dk.php?act=play&p=aHR0cDovLzEyOC4xNC4yMDYuMTY2L3B1bGwtZjUtbXB0Y3AuZmxpdmUuZG91eWluY2RuLmNvbS9saXZlL3p0eHcuZmx2&key=888
 中天新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
 中天新闻,http://dev.sugonedu.com:8081/live/999ztxw.m3u8
-中天新闻,https://gh-proxy.com/raw.githubusercontent.com/ChiSheng9/iptv/master/TV28.m3u8
 中天新闻 YT,https://www.youtube.com/watch?v=vr3XyVCR4T0
 中天亚洲,http://tv.cloudcdn.me:80/live.ts?uid=4280&deviceMac=00:1A:79:F2:0F:96&channelId=133119
 中天亚洲台,http://ktpremium.world:2095/live/80996723/20332/25987.ts
 中天综合台,http://ktpremium.world:2095/live/80996723/20332/1003299.ts
 中視新聞,http://74.91.26.218:82/live/ctvnews.m3u8
+中視新聞,http://122.117.52.171:50007/4gtv-4gtv074/index.m3u8?token=5iJ9eQRpMPrkYRqehLPH6bVTogyOzu016v2gydVSLrnIxsD9GzXdMnZ4GvaM9n8z&proxy=true
 中視,http://74.91.26.218:82/live/ctv.m3u8
 中视经典,http://167.88.62.43:64008/0.ts
 中視經典,http://206.187.210.30/sf/dk/dk.php?act=play&p=aHR0cDovLzE2Ny44OC42Mi40Mzo2NDAwOC8wLnRz&key=888
@@ -681,7 +684,14 @@ TVBS新闻台,http://ktpremium.world:2095/live/80996723/20332/870536.ts
 TVBS欢乐台,http://ktpremium.world:2095/live/80996723/20332/918585.ts
 TVBS精采台,http://ktpremium.world:2095/live/80996723/20332/515128.ts
 TVBS亞洲台,video://https://m.italkbbtv.com/live/62cc940d4725b5305843ac53
+东森新闻,http://122.117.52.171:50007/4gtv-4gtv152/index.m3u8?token=5iJ9eQRpMPrkYRqehLPH6bVTogyOzu016v2gydVSLrnIxsD9GzXdMnZ4GvaM9n8z&proxy=true
+东森財經新闻,http://122.117.52.171:50007/4gtv-4gtv153/index.m3u8?token=5iJ9eQRpMPrkYRqehLPH6bVTogyOzu016v2gydVSLrnIxsD9GzXdMnZ4GvaM9n8z&proxy=true
 东森超视 34.5,http://38.64.72.148/hls/modn/list/2013/chunklist0.m3u8
+華視新聞,http://122.117.52.171:50007/4gtv-live452/index.m3u8?token=5iJ9eQRpMPrkYRqehLPH6bVTogyOzu016v2gydVSLrnIxsD9GzXdMnZ4GvaM9n8z&proxy=true
+民視新聞,http://122.117.52.171:50007/4gtv-live413/index.m3u8?token=5iJ9eQRpMPrkYRqehLPH6bVTogyOzu016v2gydVSLrnIxsD9GzXdMnZ4GvaM9n8z&proxy=true
+民視,http://211.72.174.95:8115/0.ts
+台視,http://211.72.174.95:8112/0.ts
+公視,http://211.72.174.95:8116/0.ts
 年代新闻,https://cdn.19891230.eu.org/api/Era-News/index.m3u8
 年代新闻,http://31.43.191.125:8080/restream/restream/34869
 龙华电影,https://8.fast.hidns.vip/163189/lhdy
