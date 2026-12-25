@@ -58,6 +58,9 @@ newtv台灣,#genre#
 寰宇新聞台,http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhr6dLRgW-tYhIaaCOQEtHsI
 寰宇新聞台灣台,http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhggHtTpf4ukoE7M17XciCmM
 鏡電視新聞台,http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhmngj112rX6LPbM3NTFNgX0
+中天新闻,http://50.7.38.210:8072/ctinews/playlist.m3u8?tid=ma34564be88dc14041284&ct=17874&tsum=4c27530a08ffe34dd956619fd0f36a22
+中天新闻,http://206.187.210.30/sf/dk/dk.php?act=play&p=aHR0cDovLzEyOC4xNC4yMDYuMTY2L3B1bGwtZjUtbXB0Y3AuZmxpdmUuZG91eWluY2RuLmNvbS9saXZlL3p0eHcuZmx2&key=888
+中天新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
 TVBS 新聞台,http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhm4UOAaoLJ4_F3U2p1h-RZA
 TVBS 亞洲台,http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhmVqHuFYa4EyQiKNQ31R7bs
 TVBS 歡樂台,http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhpfYnzzw06Z1ib0ETixlJfg
@@ -112,12 +115,18 @@ SBN全球財經台,http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhqoRTddJ6-3264
 TV5MONDE STYLE HD生活時尚,http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhhurz4kWZyp8QDVSJKs_60w
 
 newtv中國,#genre#
+CCTV 1,http://173.208.234.146/live/cctv1.m3u8
+CCTV 1,http://74.91.26.218:82/live/cctv1hd.m3u8
 CCTV 2,http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhtPFYy0-vMOuYMVbMxtXgzI
+CCTV 4,http://173.208.234.146/live/cctv4.m3u8
+CCTV 4,http://74.91.26.218:82/live/cctv4hd.m3u8
 CCTV 5,http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhmY05Cro8SbKabZqt8uDJss
 CCTV 5+,http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhuEHojW4Z5YQEwWWSRx-_UI 
 CCTV 7,http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhgECaQ4ChecxgZVjbt0YMQw
 CCTV 8,http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhi3zkygWQuzbUCH6puppgHA
 CCTV 12,http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhrF3jeOVZqnc1aR1dBIfYPw
+CCTV 13,http://173.208.234.146/live/cctv13.m3u8
+CCTV 13,http://74.91.26.218:82/live/cctv13hd.m3u8
 CCTV 14,http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhrUAeH9edMvH9zZ4-VFuwKg
 CCTV 15,http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhsXclhd2lMRkV8DtbEGZhzo
 CCTV 16,http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhsLnjhiEwDZ9rR91YCxWqWY
